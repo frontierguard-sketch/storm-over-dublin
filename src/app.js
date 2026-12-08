@@ -90,6 +90,7 @@ function renderNamedArea() {
     : "No bridge endpoint for this area appears in the current bridge register.";
   note.textContent = [area.note, bridgeText].filter(Boolean).join(" ");
   namedAreaDetail.append(title, source, note);
+  if (mapMarkSelect) mapMarkSelect.value = area.id;
   renderAreaGrid();
   if (endpoints.length) {
     const links = document.createElement("div");
@@ -209,6 +210,75 @@ $("flip-unit").addEventListener("click", () => { fatigued = !fatigued; renderUni
 unitSelect.value = UNITS[0]?.id ?? "";
 renderUnit();
 
+// Map calibration: approximate area centre-points, not inferred boundaries.
+const mapMarkSelect = $("map-mark-select");
+const mapMarkToggle = $("map-mark-toggle");
+const mapMarkStatus = $("map-mark-status");
+const mapMarkers = $("map-markers");
+const MAP_POINTS_KEY = "storm-over-dublin-map-points-v1";
+let mapPoints = {};
+try { mapPoints = JSON.parse(localStorage.getItem(MAP_POINTS_KEY) || "{}"); } catch { mapPoints = {}; }
+for (const area of MAP_AREAS) {
+  const option = document.createElement("option");
+  option.value = area.id;
+  option.textContent = area.id + " · " + (area.name || "Name pending");
+  mapMarkSelect.append(option);
+}
+let mapMarkMode = false;
+function renderMapMarkers() {
+  mapMarkers.replaceChildren();
+  for (const area of MAP_AREAS) {
+    const point = mapPoints[area.id];
+    if (!point) continue;
+    const marker = document.createElement("button");
+    marker.type = "button";
+    marker.className = "map-point";
+    marker.style.left = (point.x * 100) + "%";
+    marker.style.top = (point.y * 100) + "%";
+    marker.textContent = area.id;
+    marker.title = area.id + " · " + (area.name || "Name pending");
+    marker.addEventListener("click", event => {
+      event.stopPropagation();
+      namedAreaSelect.value = area.id;
+      renderNamedArea();
+      mapMarkSelect.value = area.id;
+    });
+    mapMarkers.append(marker);
+  }
+  mapMarkStatus.textContent = Object.keys(mapPoints).length + " of " + MAP_AREAS.length + " area positions recorded.";
+}
+function saveMapPoints() {
+  try { localStorage.setItem(MAP_POINTS_KEY, JSON.stringify(mapPoints)); } catch {}
+}
+mapMarkToggle.addEventListener("click", () => {
+  mapMarkMode = !mapMarkMode;
+  mapMarkToggle.textContent = mapMarkMode ? "Cancel marking" : "Mark on map";
+  mapFrame.classList.toggle("is-marking", mapMarkMode);
+  mapMarkStatus.textContent = mapMarkMode ? "Click the map to position Area " + mapMarkSelect.value + "." : Object.keys(mapPoints).length + " of " + MAP_AREAS.length + " area positions recorded.";
+});
+mapStage.addEventListener("click", event => {
+  if (!mapMarkMode || event.target.closest(".map-point")) return;
+  const rect = mapStage.getBoundingClientRect();
+  const x = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
+  const y = Math.max(0, Math.min(1, (event.clientY - rect.top) / rect.height));
+  mapPoints[mapMarkSelect.value] = { x: Number(x.toFixed(5)), y: Number(y.toFixed(5)) };
+  saveMapPoints();
+  renderMapMarkers();
+  mapMarkMode = false;
+  mapMarkToggle.textContent = "Mark on map";
+  mapFrame.classList.remove("is-marking");
+});
+$("map-export-points").addEventListener("click", () => {
+  const payload = { source: "SOD_3.2_Map_hi.jpg", coordinateSystem: "normalised-image-0-to-1", points: mapPoints };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "storm-over-dublin-map-points.json";
+  link.click();
+  URL.revokeObjectURL(url);
+});
+renderMapMarkers();
 // Map zoom and pan. Zoom preserves the map point beneath the cursor.
 const zoomRange = $("map-zoom-range");
 const mapFrame = document.querySelector(".map-frame");
@@ -257,7 +327,7 @@ mapFrame.addEventListener("wheel", event => {
 // Drag the map with the mouse when zoomed in.
 let dragStart = null;
 mapFrame.addEventListener("pointerdown", event => {
-  if (event.pointerType !== "mouse" || event.button !== 0 || mapZoom <= 100) return;
+  if (mapMarkMode || event.pointerType !== "mouse" || event.button !== 0 || mapZoom <= 100) return;
   dragStart = {
     x: event.clientX, y: event.clientY,
     left: mapFrame.scrollLeft, top: mapFrame.scrollTop,
