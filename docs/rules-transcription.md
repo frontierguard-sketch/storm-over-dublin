@@ -179,7 +179,7 @@ The starting-state values previously recorded in Section 2 are therefore verifie
 - Leaders have Ability, Rank, and MF from left to right when Fresh, and Ability on their Fatigued side. Ability affects Combat, Rally, Reinforcements, and VPs; Rank affects Command, Court-Martial, and VPs (3.4.1–3.4.3, p. 2).
 - Executed Rebel Leaders marked “X” subtract one from their Court-Martial 1d6 (3.4.4, p. 2).
 - Staff Leaders halve their Rank (rounded up) for Command and may not be Rallied (3.4.5, p. 2).
-- Wounded Leaders are always Fatigued, may not Rally, have 0 Ability, receive +2 to Escape 2d6s and +1 to Court-Martial 1d6s, and are Killed if Wounded again (3.3.6 as printed in the extracted text; page 3). **Section-number verification required:** the paragraph appears under the Leaders rules, but its printed number should be checked visually before final publication.
+- Wounded Leaders are always Fatigued, may not Rally, have 0 Ability, receive +2 to Escape 2d6s and +1 to Court-Martial 1d6s, and are Killed if Wounded again (3.3.6 as printed in the extracted text; page 3). The rendered page image confirms that the printed paragraph number is **3.3.6** (Rulebook p. 3), even though the paragraph concerns Wounded Leaders and appears immediately before section 4.0. Preserve the printed number as shown; do not silently renumber it.
 
 ### 8.4 Turn sequence and impulse — verified
 
