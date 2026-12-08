@@ -1,10 +1,11 @@
 # Documentation
 
-This directory holds the source inventory, verified transcriptions, rules references and recorded rulings.
+This directory holds the source inventory, working transcriptions, rules references and recorded rulings.
 
 ## Status
 
 - [Source inventory](source-inventory.md)
 - [Project decisions and rulings](project-decisions.md)
+- [Rules transcription and verification tracker](rules-transcription.md)
 
-**Important:** The full rulebook/playbook/player-aid transcription is not yet complete or approved. Do not treat the working summaries in this repository as a substitute for checking the original materials. Game coding remains gated on transcription approval.
+**Important:** The rules transcription is in progress and is not yet complete or approved. The tracker separates established project rulings from source details still requiring page-by-page verification. Do not treat it as a substitute for the original materials. Game coding remains gated on the user's approval of the complete transcription.
