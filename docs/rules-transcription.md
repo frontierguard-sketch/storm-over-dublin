@@ -337,3 +337,46 @@ Rebel Player places all Rebel Units in the Rebel Cup and draws 45 Units and plac
 | 57 (St Stephens Green) | 2nd Dublin (MacBride, MacDonagh, O’Hanrahan, A Coy, B Coy, C Coy, D Coy, and Fianna). |
 
 **Cross-checks still required:** compare the above formation labels, named Leaders, Companies, and optional Large Unit groupings with the Government and Rebel counter-sheet fronts and reverses. Do not infer counter strengths, Ability, Rank, MF, Fatigued DF, or reverse-side Formation labels from this set-up list. The original Rulebook typography (including spellings such as “St Stephens Green”, “Béaslai”, and “Céannt”) is retained as printed in the extracted source.
+
+
+### 8.14 Unit types and Combat Units — source transcription supplied by user
+
+**Source:** Rulebook 3.0–3.2.2, printed page 2 (section text supplied directly by the user on 8 December 2026; visual comparison with the PDF remains pending).
+
+#### 3.0 UNITS
+
+#### 3.1 UNIT TYPES
+
+**3.1.1** Fresh Units use the front of the counter with their name at the top. All Reinforcements are Fresh.
+
+**3.1.2** Fatigued Units use the reverse of the counter with their Formation name at the top.
+
+**3.1.3** Enemy Units Government and Rebel Units are the Enemies of each other.
+
+**3.1.4** British Units are controlled by the Government Player and have a Union Flag on their Fatigued side. They are white with a red stripe in 1916 and white with a blue stripe in 1922. In 1916 British Reinforcements have their Turn of arrival in blue and Entry Area in red on their Fatigued side.
+
+*Game Note* British units have an English Rose, Irish Harp, Scottish Thistle, Red Hand of Ulster, Welsh Dragon, or Cross of Offa (of the 59th Division) to indicate their nationality.
+
+**3.1.5** 59th Division Units 176th Brigade, 177th Brigade, 178th Brigade, and Divisional Artillery (DA) Units are all treated as 59th Division Units by the Sandbach Leader for Command and RPs.
+
+**3.1.6** Large Units The ¾ inch counters are Large Units and count double for crossing Bridges, Stacking, Support, and Command (if the Lead Unit).
+
+*Game Note* These represent full strength cavalry regiments, infantry battalions and artillery brigades used by the British in 1916.
+
+**3.1.7** Free State Units are controlled by the Government Player, are white with an orange stripe, and have an Irish Tricolour on their Fatigued side.
+
+*Game Note* Both Free State and Rebel Units use the Fianna Fáil (Soldiers of Destiny) badge designed by Eoin McNeill for the Irish Volunteers, as does the modern Irish Army.
+
+**3.1.8** Rebel Units are controlled by the Rebel Player. Rebel Units used in 1916 and 1922 are green, Rebel Units used only in 1916 are white with a green stripe, and Rebel Units used only in 1922 are green with a white stripe. Rebel Units have an Irish Republic Flag on their Fatigued side.
+
+#### 3.2 COMBAT UNITS
+
+**3.2.1** Combat Units have their Attack Factor (AF), Defence Factor (DF), and Movement Factor (MF) from left to right on their Fresh side, and reduced DF on their Fatigued side.
+
+*Game Note* Units have 1 DF for each 25 officers and men, but were mostly untrained, so just have 1 AF for each 100 officers and men.
+
+**3.2.2** Combat Units with > 0 AF may be Lead Units in an Assault.
+
+*Example* The 5th (Extra Reserve) Battalion, Royal Dublin Fusiliers, 25th Brigade was an Irish Catholic unit in the British Army in 1916. It is a Large Combat Unit with 9 AF, 36 DF, and 4 MF if Fresh, 18 DF if Fatigued. It arrives on Turn 4 in the Curragh Entry Area.
+
+**Verification note:** This passage is recorded as supplied by the user. Compare spelling, punctuation, typography, and the page image against `Original_Documents/SOD 3.2 Rulebook.pdf` before treating it as a fully source-verified diplomatic transcription.
