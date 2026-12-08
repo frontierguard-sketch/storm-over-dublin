@@ -9,7 +9,7 @@
 </head>
 <body>
   <header class="topbar">
-    <div><p class="eyebrow">DIGITAL PLAYTEST BUILD · 0.2</p><h1>Storm Over Dublin</h1><p class="subtitle">The Proclamation of the Republic · 1916</p></div>
+    <div><p class="eyebrow">DIGITAL PLAYTEST BUILD · 0.3</p><h1>Storm Over Dublin</h1><p class="subtitle">The Proclamation of the Republic · 1916</p></div>
     <div class="turn-panel" aria-live="polite"><span>TURN</span><strong id="turn-value">2</strong><span>IMPULSE</span><strong id="impulse-value">0</strong><span id="weather-value" class="weather">FAIR</span></div>
   </header>
   <main>
@@ -29,8 +29,10 @@
           <button id="zoom-reset" class="secondary" type="button">Reset</button>
           <output id="zoom-value" for="map-zoom-range">100%</output>
         </div>
-        <div class="map-frame"><div id="map-stage" class="map-stage"><img src="../Original_Documents/SOD_3.2_Map_hi.jpg" alt="Storm Over Dublin game map" onerror="this.hidden=true;document.getElementById('map-fallback').hidden=false"><div id="map-fallback" hidden>Map image not found. Check the original document filename and path.</div></div></div>
-        <p class="hint">Map shown at original scale. Bridge-zone links can be explored in the inspector; ordinary land adjacency and clickable map boundaries still require a visual audit.</p>
+        <div class="map-frame" aria-label="Scrollable game map. Use the wheel to zoom, Shift plus wheel to pan horizontally, or drag when zoomed in.">
+          <div id="map-stage" class="map-stage"><img src="../Original_Documents/SOD_3.2_Map_hi.jpg" alt="Storm Over Dublin game map" draggable="false" onerror="this.hidden=true;document.getElementById('map-fallback').hidden=false"><div id="map-fallback" hidden>Map image not found. Check the original document filename and path.</div></div>
+        </div>
+        <p class="hint">Zoom with the slider, + / − buttons or mouse wheel. Drag the map when zoomed in; hold Shift while using the wheel to pan horizontally.</p>
       </section>
       <aside class="side-panel">
         <section class="card">
@@ -72,7 +74,7 @@
       </aside>
     </div>
   </main>
-  <footer>Storm Over Dublin · Prototype 0.2 · Source-backed data only; unresolved rules remain out of the engine.</footer>
+  <footer>Storm Over Dublin · Prototype 0.3 · Source-backed data only; unresolved rules remain out of the engine.</footer>
   <script type="module" src="./app.js"></script>
 </body>
 </html>
