@@ -232,3 +232,31 @@ A final vertical-grid recount of the Government Reverse left block also removed 
 4. Names and spelling should follow the source counter where recording the counter face, and the Rulebook where quoting the set-up instruction. Any difference should be logged, not silently normalised.
 
 **Result:** all principal set-up formation/leader/company labels are represented somewhere across the four sheets, but the physical pairing and the 5th Dublin front identity remain unresolved. This is not a declaration that every individual counter is accounted for.
+
+
+## 10. Unit identification rules now supplied from Rulebook 3.0–3.2.2
+
+**Source:** Rulebook 3.1.1–3.1.8 and 3.2.1–3.2.2, printed p. 2. Text supplied by the user; visual source comparison is pending.
+
+These rules clarify how the counter faces should be read:
+
+- A **Fresh Unit** uses the front face, with the Unit name at the top. All Reinforcements are Fresh.
+- A **Fatigued Unit** uses the reverse face, with the Formation name at the top. This confirms that reverse-side formation labels are the intended fatigue-side identity, rather than a second independent unit name.
+- British Units are Government-controlled and have a Union Flag on the Fatigued side. 1916 British Units are white with a red stripe; 1922 British Units are white with a blue stripe. For 1916 British Reinforcements, the Fatigued side shows Turn of arrival in blue and Entry Area in red.
+- Nationality artwork on British Units includes the English Rose, Irish Harp, Scottish Thistle, Red Hand of Ulster, Welsh Dragon, and Cross of Offa (59th Division).
+- 176th, 177th and 178th Brigades and Divisional Artillery (DA) are treated as 59th Division Units by Sandbach for Command and RPs.
+- Free State Units are Government-controlled, white with an orange stripe, and have an Irish Tricolour on the Fatigued side.
+- Rebel Units are Rebel-controlled. Units used in both 1916 and 1922 are green; 1916-only Units are white with a green stripe; 1922-only Units are green with a white stripe. Rebel Units have an Irish Republic Flag on the Fatigued side.
+- Combat Unit front values are AF, DF and MF from left to right; the Fatigued side shows reduced DF.
+- Only Combat Units with AF greater than zero may be Lead Units in an Assault (Rulebook 3.2.2).
+
+### Effect on the counter audit
+
+1. Front/reverse matching must be checked as a single counter's two states: Fresh front name at top; Fatigued reverse Formation name at top. Matching by the same printed label is not expected in every case.
+2. Reverse-side faction flags and stripe colours should be transcribed as explicit visual fields. They help classify the counter's controlling Player and scenario-era use; do not replace the printed Formation label.
+3. British reinforcement Turn and Entry Area codes are separate printed fields, with blue and red respectively. Do not treat them as combat statistics.
+4. Nationality badges are identification artwork. Record them as symbols, not as coloured numerical values.
+5. The 59th Division treatment is a special Command/RP relationship for Sandbach. Do not generalise it to other Leaders or formations.
+6. The AF eligibility rule confirms that AF 0 Combat Units cannot ordinarily Lead an Assault. Keep the previously recorded Turn 2 Convoy instruction as its scenario-specific exception; do not broaden it.
+
+This section is a transcription guide, not a completed reinspection of every counter. The four counter sheets still require close image proofing and physical face-pairing verification.
