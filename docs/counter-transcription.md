@@ -169,3 +169,17 @@ A second count check against the visible 8-column grid corrected two transcripti
 ### Counter value semantics
 
 The three-part values printed on the fronts (for example `5-15-5`, `½-2-3`, or `1-3-7`) are recorded literally. Their field order and precise meaning must be confirmed from the Rulebook glossary/rules before data modelling. Coloured square numbers and reverse-side letter codes likewise remain literal printed data pending source definition.
+
+
+## 8. Rulebook-backed interpretation of printed counter fields
+
+The Rulebook's unit definitions now allow some of the literal front-side values to be identified without guesswork:
+
+- **Combat Units:** the three front-side values are **AF, DF, MF**, from left to right. The Fatigued reverse shows reduced DF (Rulebook 3.2.1–3.2.2, printed p. 2).
+- **Leaders:** the three front-side values are **Ability, Rank, MF**, from left to right. The Fatigued reverse shows Ability (Rulebook 3.4.1–3.4.3, printed p. 2).
+- **Executed Rebel Leaders:** an `X` attached to a Rebel Leader's Rank marks an executed Leader and subtracts one from that Leader's Court-Martial 1d6 (Rulebook 3.4.4, printed p. 2).
+- **Large Units:** the Rulebook identifies ¾-inch counters as Large; they count double for Bridge crossing, Stacking, Support and Command when the Lead Unit (Rulebook 3.1.6, printed p. 2).
+
+For Leader entries above, a coloured square with a number is the first numeric field (Ability); the two following numbers are Rank and MF. It is not a fourth stat. The colour of the square is preserved visually but no independent rules effect is assigned to red/yellow highlighting here.
+
+The interpretation above applies only to counter types covered by those Rulebook definitions. Do not assume that a formation/command reverse counter's single number, colour, or letter suffix has the same meaning. Those reverse-side codes still need their own rule reference.
