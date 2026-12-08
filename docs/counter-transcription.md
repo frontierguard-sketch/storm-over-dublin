@@ -185,3 +185,50 @@ The interpretation above applies only to counter types covered by those Rulebook
 
 
 A final vertical-grid recount of the Government Reverse left block also removed an extra duplicated row in the first draft: after the mixed HQ row, there is one full row of eight HQ counters marked 3, followed immediately by the row of six 2nd Eastern counters and two HQ counters. There are not two consecutive full HQ rows marked 3.
+
+
+## 9. Scenario set-up label reconciliation — first pass
+
+**Scenario source:** Rulebook 12.2.8–12.2.11, printed pp. 6–7 (transcribed in `docs/rules-transcription.md`). This is a name/label reconciliation only. It does not establish front/reverse pairing, starting counter strength, or which optional formation is selected.
+
+### Government set-up labels
+
+| Rulebook set-up label | Counter-sheet evidence | Status |
+|---|---|---|
+| Dublin (10th RDFus) | Government Reverse has 10th RDFus formation counters; Government Front has D Coy and A–D Coy counters | Labels present; exact pairing pending |
+| Ireland (Cowan) | Cowan Leader front; Ireland reverse counters | Labels present; pairing pending |
+| Ireland (Wimborne) | Wimborne Leader front; Ireland reverse counters | Labels present; pairing pending |
+| Dublin (6th RCR) | 6th RCR reverse counters | Reverse label present; front pairing pending |
+| 6th RCR (12th PWRL) | 12th PWRL front; 6th RCR reverse counters | Labels present; pairing pending |
+| 6th RCR (3/1st City, 3/1st CLY, 3/1st WHY, 5th RIL, 12th PWRL) | All five named front labels are visible; 6th RCR reverse counters are visible | Labels present; pairing pending |
+| Dublin (RIC Cadets) | RIC Cadets front; Dublin reverse counters | Labels present; pairing pending |
+| 6th RCR (Convoy) | Convoy front; 6th RCR reverse counters | Labels present; pairing pending |
+| Dublin (Kennard) | Kennard Leader front; Dublin reverse counters | Labels present; pairing pending |
+| 3rd RIRif (Colthurst and D Coy) | Colthurst and D Coy fronts; 3rd RIRif reverse counters | Labels present; pairing pending |
+| 3rd RIRif (Colthurst, A–D Coy) | Colthurst and A–D Coy fronts; 3rd RIRif reverse counters | Labels present; pairing pending |
+| Dublin (3rd Irish) / 3rd Irish (A–D Coy) | 3rd Irish reverse counters; A–D Coy fronts | Labels present; pairing pending |
+| Ireland (Price) | Price Leader front; Ireland reverse counters | Labels present; pairing pending |
+
+### Rebel set-up labels
+
+| Rulebook set-up label | Counter-sheet evidence | Status |
+|---|---|---|
+| HQ | HQ reverse counters; named HQ Leaders and Companies on Rebel Front | Labels present; pairing pending |
+| ICA | ICA reverse counters; named Leaders/Companies on Rebel Front | Labels present; pairing pending |
+| Hibernian | Hibernian reverse counters | Reverse label present; front pairing pending |
+| 1st Dublin | 1st Dublin reverse counters; named Leaders and A–G Company fronts; Fianna fronts | Labels present; pairing pending |
+| 2nd Dublin | 2nd Dublin reverse counters; named Leaders and A–D Company fronts; Fianna fronts | Labels present; pairing pending |
+| 3rd Dublin | 3rd Dublin reverse counters; de Valera and A/C/D Company fronts | Labels present; pairing pending |
+| 4th Dublin | 4th Dublin reverse counters; Brugha, Céannt and A/D/F Company fronts | Labels present; pairing pending |
+| 5th Dublin | 5th Dublin reverse counters; no front label explicitly reading “5th Dublin” visible | Reverse label present; front pairing unresolved |
+| Cumann | Cumann fronts | Front label present; reverse pairing pending |
+| Fianna | Fianna fronts | Front label present; reverse pairing pending |
+
+### Reconciliation notes
+
+1. The Rulebook set-up uses formation labels (for example, **Dublin**, **Ireland**, **3rd RIRif**, **6th RCR**, **HQ**, and **ICA**) that do not always appear as the corresponding front-side label. Their reverse-side presence is evidence of a formation identity, but it is not enough to pair each physical counter.
+2. The 5th Dublin formation appears on the Rebel Reverse sheet, while no front counter visibly carries the printed title “5th Dublin”. Do not infer that any particular generic Company front belongs to it until the actual front/reverse registration or another source confirms the pairing.
+3. The Government alternatives in Rulebook 12.2.10 are alternative counter groupings. The counter register records all visible counters, not a selected option. Do not count both alternatives as simultaneously deployed.
+4. Names and spelling should follow the source counter where recording the counter face, and the Rulebook where quoting the set-up instruction. Any difference should be logged, not silently normalised.
+
+**Result:** all principal set-up formation/leader/company labels are represented somewhere across the four sheets, but the physical pairing and the 5th Dublin front identity remain unresolved. This is not a declaration that every individual counter is accounted for.
