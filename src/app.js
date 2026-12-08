@@ -57,6 +57,10 @@ for (const area of MAP_AREAS) {
   option.value = area.id;
   option.textContent = `${area.id} · ${area.name ?? "Name pending"}`;
   namedAreaSelect.append(option);
+  const mapOption = document.createElement("option");
+  mapOption.value = area.id;
+  mapOption.textContent = area.id + " · " + (area.name || "Name pending");
+  mapMarkSelect.append(mapOption);
 }
 function renderAreaGrid() {
   areaGrid.replaceChildren();
@@ -218,12 +222,6 @@ const mapMarkers = $("map-markers");
 const MAP_POINTS_KEY = "storm-over-dublin-map-points-v1";
 let mapPoints = {};
 try { mapPoints = JSON.parse(localStorage.getItem(MAP_POINTS_KEY) || "{}"); } catch { mapPoints = {}; }
-for (const area of MAP_AREAS) {
-  const option = document.createElement("option");
-  option.value = area.id;
-  option.textContent = area.id + " · " + (area.name || "Name pending");
-  mapMarkSelect.append(option);
-}
 let mapMarkMode = false;
 function renderMapMarkers() {
   mapMarkers.replaceChildren();
