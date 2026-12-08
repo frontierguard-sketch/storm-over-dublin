@@ -75,9 +75,9 @@ These are project rulings captured from the user's earlier instructions and appr
 | Rulebook — fatigue and rally | Fatigue creation/removal, rally procedure and restrictions | Core prose rules transcribed in Section 8; PAC rally costs remain pending |
 | Rulebook — communications | Full rule, modifiers, timing and exceptions | Pending |
 | Rulebook — victory points | Scoring, thresholds, timing and adjustments | Core prose rules and victory thresholds transcribed in Section 8; PAC VP chart remains pending |
-| Player Aid Card | Every chart, table, modifier and reminder | Partial rally/bridge rulings only; full transcription pending |
-| Government counters | Front/reverse identities and all printed values | Pending |
-| Rebel counters | Front/reverse identities and all printed values | Pending |
+| Player Aid Card | Every chart, table, modifier and reminder | User-supplied text transcription in `docs/player-aid-transcription.md`; visual verification against PDF pending |
+| Government counters | Front/reverse identities and all printed values | First visual transcription in `docs/counter-transcription.md`; high-magnification proofread and pairing verification pending |
+| Rebel counters | Front/reverse identities and all printed values | First visual transcription in `docs/counter-transcription.md`; high-magnification proofread and pairing verification pending |
 | Map | Area labels, boundaries, terrain, river crossings and all non-bridge adjacency | Bridge links separately recorded; full map audit pending |
 | Playbook | Historical/background reading only; excluded from rules extraction | No further action required |
 
