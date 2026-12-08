@@ -1,5 +1,6 @@
 import { BRIDGES } from "../data/bridges.js";
 import { UNITS } from "../data/units.js";
+import { SCENARIO_SETUP_1916 } from "../data/scenario-1916.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -51,6 +52,37 @@ $("next-turn").addEventListener("click", () => {
 });
 $("impulse-select").addEventListener("change", e => $("impulse-value").textContent = e.target.value);
 $("weather-select").addEventListener("change", e => $("weather-value").textContent = e.target.value.toUpperCase());
+
+// Scenario setup reference: formation-level entries only, transcribed from Rulebook §12.2.
+const setupSide = $("setup-side");
+function renderSetup() {
+  const entries = SCENARIO_SETUP_1916[setupSide.value];
+  const list = $("setup-list");
+  list.replaceChildren();
+  for (const entry of entries) {
+    const section = document.createElement("section");
+    section.className = "setup-entry";
+    const heading = document.createElement("strong");
+    heading.textContent = `${entry.area} · ${entry.name}`;
+    const items = document.createElement("ul");
+    for (const option of entry.options) {
+      const li = document.createElement("li");
+      li.textContent = option;
+      items.append(li);
+    }
+    section.append(heading, items);
+    list.append(section);
+  }
+  const notes = $("setup-notes");
+  notes.replaceChildren();
+  for (const note of SCENARIO_SETUP_1916.notes) {
+    const li = document.createElement("li");
+    li.textContent = note;
+    notes.append(li);
+  }
+}
+setupSide.addEventListener("change", renderSetup);
+renderSetup();
 
 // Counter detail is deliberately data-driven; no unverified sheet pairing is assumed.
 const unitSelect = $("unit-select");
