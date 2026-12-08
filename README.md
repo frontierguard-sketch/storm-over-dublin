@@ -4,17 +4,17 @@ A digital implementation and rules reference for the *Storm Over Dublin* board g
 
 ## Project status
 
-**Current stage:** Early implementation — Prototype 0.1. Source transcription and verification continue alongside development.
+**Current stage:** Early implementation — Prototype 0.3. Source transcription and verification continue alongside development.
 
-The first playable scenario is planned to be **The Proclamation of the Republic (1916)**. Implementation is proceeding in small, reversible slices using only established data. Unverified mechanics remain explicitly unimplemented; the prototype is a working shell, not yet a complete playable rules engine.
+The first playable scenario is **The Proclamation of the Republic (1916)**. The browser prototype currently includes the original map, turn/impulse/weather controls, bridge-zone inspection, one source-verified unit face flip, and a formation-level scenario setup reference. Unverified mechanics remain explicitly unimplemented; this is not yet a complete playable rules engine.
 
 ## Repository structure
 
 | Directory | Purpose |
 |---|---|
 | `docs/` | Source inventory, transcriptions, rules references and rulings |
-| `data/` | Areas, bridge connections, units, formations, events and scenario setup |
-| `src/` | Game engine, rules logic and user interface (not started) |
+| `data/` | Bridge connections, verified unit example and scenario setup reference |
+| `src/` | Browser prototype and user interface |
 | `tests/` | Rules tests, movement validation and simulation tests (not started) |
 | `assets/` | Map and counter artwork |
 | `releases/` | Stable playable versions |
@@ -56,3 +56,4 @@ python -m http.server 8000
 ```
 
 Then open [http://localhost:8000/src/](http://localhost:8000/src/) in your browser. Keep the `Original_Documents/` folder in place so the map image can load.
+\n\n## Browser preview\n\nOnce GitHub Pages has finished publishing, open the [Storm Over Dublin browser prototype](https://frontierguard-sketch.github.io/storm-over-dublin/). The root page redirects to `src/`.\n
