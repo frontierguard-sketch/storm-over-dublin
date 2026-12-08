@@ -132,3 +132,160 @@ For this example, the destination/category is VP and the trigger/context is the 
 ## 7. Approval gate
 
 This is a working index of established project knowledge, not the finished transcription. The user must review and approve the full source-backed transcription, including charts, counter data and map data, before any game-engine or interface coding begins.
+
+
+## 8. Rulebook extraction — source-confirmed findings
+
+**Source inspected:** `Original_Documents/SOD 3.2 Rulebook.pdf`, 10 printed pages. Text extraction was checked across all ten pages against the rendered page images available in the uploaded PDF. References below use the printed page numbers.
+
+This section records source-confirmed rules and scenario facts. It is not a substitute for the complete Player Aid Card, counter, and map transcription.
+
+### 8.1 Scenario start — verified
+
+| Item | Rulebook value | Source |
+|---|---|---|
+| Scenario | 12.2 The Proclamation of the Republic | Rulebook p. 6 |
+| Starting VPs | -31 VPs, including -25 Handicap VPs | 12.2.1, p. 6 |
+| Impulse | 0 (Fair) | 12.2.1, p. 6 |
+| Turn | 2 | 12.2.1, p. 6 |
+| Initiative | Rebel Initiative | 12.2.1, p. 6 |
+| Turn 6 handicap | +20 Handicap VPs | 12.2.2, p. 6 |
+| Turn 10 handicap, if continuing play | +5 Handicap VPs | 12.2.2, p. 6 |
+
+The starting-state values previously recorded in Section 2 are therefore verified against Rulebook p. 6. Government scripted activations are separately listed in 12.2.6 and 12.2.7 (p. 6): the Convoy instruction in Impulse 0 of Turn 2, and Charge of the Lancers in Impulse 2 of Turn 2. These are scenario instructions, not general activation rules.
+
+### 8.2 Map and boundaries — verified
+
+- The map represents 12 square miles (25 km²) of Dublin City and is divided into 64 Areas (2.1, p. 1).
+- Areas 01–58 have TEM Boxes; the number on the left identifies the Area and the number on the right is its Terrain Effects Modifier (2.1.2, p. 1).
+- Buildings in Areas 01–58 affect VPs. Government Buildings are orange, Civic Buildings green, Barracks red, and Railway Stations white with red borders (2.2.1, p. 2).
+- Barrack Areas provide 1 RP for the side controlling them in the Rally Phase (2.2.2, p. 2).
+- Land Boundaries are black and may be crossed by Units (2.3.1, p. 2).
+- Water Boundaries are blue and may not be crossed except at a Bridge, or by **British Leaders moving to or from the Docks Entry Area**. Units may only be Rallied across a Water boundary with a Bridge. Fire may not spread over a Water boundary (2.3.2, p. 2).
+- Bridges are indicated with grey circles. A maximum of 5 Units may move across a Bridge in each Impulse. A maximum of 5 Units may Retreat across a Bridge in each Impulse and each Rally Phase. Large Units count double and Leaders count as half (rounded up). Bridges also affect Combat (2.3.3, p. 2).
+
+**Correction to the working notes:** the British Leader exception is not an unrestricted permission to cross any water boundary. The Rulebook wording is specifically “British Leaders moving to or from the Docks Entry Area” (2.3.2, p. 2). The bridge movement/retreat capacities and counting treatment are expressly stated in 2.3.3 (p. 2).
+
+### 8.3 Units and leaders — verified
+
+- Fresh Units use the front of the counter; all Reinforcements are Fresh. Fatigued Units use the reverse (3.1.1–3.1.2, p. 2).
+- Government and Rebel Units are enemies of each other (3.1.3, p. 2).
+- 59th Division Units (176th Brigade, 177th Brigade, 178th Brigade, and Divisional Artillery) are treated as 59th Division Units by the Sandbach Leader for Command and RPs (3.1.5, p. 2).
+- The ¾-inch counters are Large Units. They count double for crossing Bridges, Stacking, Support, and Command if the Lead Unit (3.1.6, p. 2).
+- Combat Units show AF, DF, and MF from left to right on the Fresh side, and reduced DF on the Fatigued side. Combat Units with more than 0 AF may be Lead Units in an Assault (3.2.1–3.2.2, p. 2).
+- Artillery Units may not be Lead Units in an Assault. They may Bombard and Support if they have not moved that Impulse (3.3.1, p. 2).
+- 1916 Helga may not leave the Docks Entry Area and may only Bombard and Support Dockside Areas (3.3.2, p. 2).
+- 1922 RAF Units may not leave the RAF Baldonnel Box, may Bombard or Support any Area, and are Fatigued by the Rain Event (3.3.3, p. 2).
+- Leaders have Ability, Rank, and MF from left to right when Fresh, and Ability on their Fatigued side. Ability affects Combat, Rally, Reinforcements, and VPs; Rank affects Command, Court-Martial, and VPs (3.4.1–3.4.3, p. 2).
+- Executed Rebel Leaders marked “X” subtract one from their Court-Martial 1d6 (3.4.4, p. 2).
+- Staff Leaders halve their Rank (rounded up) for Command and may not be Rallied (3.4.5, p. 2).
+- Wounded Leaders are always Fatigued, may not Rally, have 0 Ability, receive +2 to Escape 2d6s and +1 to Court-Martial 1d6s, and are Killed if Wounded again (3.3.6 as printed in the extracted text; page 3). **Section-number verification required:** the paragraph appears under the Leaders rules, but its printed number should be checked visually before final publication.
+
+### 8.4 Turn sequence and impulse — verified
+
+Each Turn has five Phases (5.1, p. 3):
+
+1. **Event Phase:** flip the Impulse marker to Fair, make an Event 2d6, and apply the Event Chart results (5.1.1, p. 3; chart is on the Player Aid Card).
+2. **Reinforcement Phase:** 1916 British Reinforcements are taken from the Game Track box with the Turn marker and placed in their Entry Areas. In 1922, the Government draws Free State Units from the Free State Cup based on the combined Ability of Free State HQ Staff Leaders in one Area, minus a 2d6. The Government may use Railway Movement. The Rebel Player draws from the Rebel Cup based on the combined Ability of Rebel HQ Staff Leaders in one Area, minus a 1d6 (5.1.2, p. 3).
+3. **Impulse Phase:** Government acts first, then Players alternate Impulses. The Active Player activates Units to Assault, Bombard, Move, Retreat and Support; or places/removes Barricades; or Passes. At the end of each Rebel Impulse, roll an Impulse 2d6 (−1 if Rain). If the result is greater than or equal to the number of the Game Track Box containing the Impulse marker, move it one box right and start the next Impulse; if lower, return it to Box 0 and end the Impulse Phase (5.1.3, pp. 3–4).
+4. **Rally Phase:** make Fire 2d6s; the Rebel Player may place a Fire marker in each Rebel Controlled Area with a Barracks; the Government Player Retreats and then Rallies, followed by the Rebel Player. Free Rally all Leaders except Staff and Wounded Leaders, and British Units with 5 or fewer DF (5.1.4, p. 3; see also 10.3.6, p. 5).
+5. **Victory Phase:** except on the last Turn, advance the Turn marker and begin the next Turn. On the last Turn, check VPs and determine Victory. On Turn 15 in 1916 and Turn 21 in 1922, Rebel Units Surrender and Rebel Leaders are Court-Martialled (5.1.5, p. 3).
+
+The Impulse marker records the current Impulse and Weather. Fair has no effect; Rain affects Fire 2d6s, Impulse 2d6s, and RAF (Bristol) Units (4.2.1–4.2.3, p. 3). The Initiative Player may flip the Initiative marker and re-roll the last 1d6 or 2d6; only one re-roll may be made each Impulse in the Impulse Phase, or in each other Phase, and it must be made before another action (4.3.3, p. 3).
+
+### 8.5 Control — verified
+
+- Control affects Movement, Combat, Fire, Rallying, and VPs (6.1.1, p. 3).
+- Government controls Sentry and Free State Muster Areas, and Areas with Government Units and no Rebel Units (6.1.2, p. 3).
+- Rebels control Rebel Muster Areas unless they are Sentry Areas, and Areas with Rebel Units and no Government Units (6.1.3, p. 3).
+- An Area is Contested if it has Government and Rebel Units at the start of the Impulse; Uncontrolled if it has no Units, Sentries, or Muster Box (6.1.6–6.1.7, p. 3).
+- Combat Units with more than 0 AF must Assault when entering an Enemy Controlled Area. Combat Units with 0 AF, Artillery Units, and Leaders may not enter Enemy-Controlled Areas without a Combat Unit with more than 0 AF (6.1.5, p. 3).
+
+### 8.6 Reinforcements and rail movement — verified
+
+- There are no British Reinforcements in 1922 (7.1.2, p. 3).
+- There are no Free State Reinforcements in 1916 or in the 1922 Immediate and Terrible War Scenario (7.2.1, p. 3).
+- Free State Reinforcements are placed in their Formation’s Muster Area and immediately Retreat if it is Rebel Controlled (7.2.4, p. 3).
+- Railway Movement does not Fatigue Units. Units may move only along Railway Lines, not into or through Rebel Controlled or Contested Areas (7.3.2–7.3.3, p. 3).
+- Docks Leaders in the Docks Entry Area may use Railway Movement through a Dockside Area with a Railway Station (7.3.4, p. 3).
+- Railway connections to Kingstown and between Area 15 and Athlone/Belfast are specified in 7.3.5–7.3.6 (p. 3).
+
+### 8.7 Movement, retreat, pass and barricades — verified
+
+- Activated Fresh Units move using MF (Movement Chart on PAC). Activated Fresh Leaders and Combat Units may move and Assault in the same Impulse if they have enough MF (8.3.1–8.3.2, p. 4).
+- Units must stop when they enter an Enemy Controlled or Contested Area (8.3.3, p. 4).
+- Units may not move across a Water boundary with no Bridge, into an Entry Area, or into a Combat Area that was Assaulted or Bombarded earlier that Impulse (8.3.4, p. 4).
+- Assaulting Units may only Retreat to the Area they occupied before the Combat Area; Defending Units may not Retreat into those Areas (8.4.2, p. 4).
+- Units may not Retreat to a Contested Area with Fresh Enemy Artillery or Combat Units, or to an Enemy Controlled Area (8.4.3, p. 4).
+- Units may not Retreat across a Water boundary without a Bridge. The bridge retreat capacity and counting rules are repeated in 8.4.4 (p. 4). Leaders may Retreat from the Docks Entry Area to adjacent Areas (8.4.4, p. 4).
+- Government Units may Retreat into the Athlone, Belfast, Curragh, and Kingstown Entry Areas (8.4.5, p. 4). Units may Retreat to different Areas and may overstack if there is no alternative (8.4.6, p. 4).
+- If Government Units must Retreat but cannot, place them in the Routed Box; if Rebel Units must Retreat but cannot, place them in the Captured Box (8.4.7, p. 4).
+- The Active Player may Pass. The Impulse Phase immediately ends if both Players Pass in succession (8.5.1–8.5.2, p. 4).
+- Instead of Activating Units, the Active Player may place, flip, and/or remove 1d6 Barricade markers (8.6.1, p. 4). Each Area may have no more than one Barricade marker. Placement, flipping and removal restrictions are in 8.6.3–8.6.6 (p. 4). Barricades increase the MF needed to enter their Area and may absorb CP for the Inactive Player in Combat (8.6.7, p. 4).
+
+### 8.8 Command, Assault, Bombardment and Casualty Points — verified
+
+- Leaders may Command Artillery and Combat Units to Lead or Support an Assault or Bombardment (9.1.1, p. 4).
+- No Area may be a Combat Area twice in the same Impulse (9.1.2, p. 4).
+- Leaders Command Units in an Assault or Bombardment up to their Rank; Large Units count double if the Lead Unit. Staff Leaders halve Rank for Command, rounded up. No Units Support if there is no Leader in Command (9.1.3–9.1.5, p. 4).
+- Combat Units with more than 0 AF may Assault when they enter a Contested Area, or are Activated in a Contested Area, and must Assault when they enter an Enemy Controlled Area (9.2.1, p. 4).
+- The Active Player names the Combat Area and Lead Assault Combat Unit, and may name a Commanding Leader and Supporting Artillery and/or Combat Units (9.2.3, p. 4). If possible, the Inactive Player names a Lead Defending Artillery or Combat Unit and may name a Defending Leader in the Combat Area (9.2.4, p. 4).
+- Each Player makes a Combat 2d6, calculates AV and DV using the Attack Value and Defence Value Charts on the PAC, and checks the Combat Results Chart (9.2.5, p. 4; 9.3.3, p. 5).
+- Artillery may only Bombard or Support if it has not moved or Retreated that Impulse (9.3.1, p. 4).
+- If AV > DV, the Inactive Player must absorb CP equal to the difference (9.4.1, p. 5). The order of CP absorption is specified in 9.4.2 (p. 5). All CP must be used to effect if possible; Units may be Fatigued and then Retreated, Routed, or Captured (9.4.3, p. 5).
+- Make an Escape 2d6 for each Government Unit placed in the Routed Box and each Rebel Unit placed in the Captured Box (9.4.4, p. 5; Escape Chart on PAC).
+
+### 8.9 Fire, stacking and Rally — verified
+
+- Fire Areas affect Movement, Rallying, Stacking, and VPs. Ruin Areas affect Movement and VPs; Fire markers may not be placed in a Ruin Area. Only one Fire/Ruin marker may be in each Area (10.1.1–10.1.3, p. 5).
+- Make a Fire 2d6 for each Fire Area at the start of the Rally Phase (Fire Chart on PAC). Afterwards, the Rebel Player may place a Fire marker in each Rebel Controlled Area with a Barracks (10.1.4, p. 5).
+- Stacking limits are always in effect in the Impulse Phase and at the end of each other Phase. The limit is 10 Units in an Area for each Player, counting Large Units double and Leaders half (rounded up) (10.2.1–10.2.2, p. 5).
+- If a Player exceeds the stacking limit in the Impulse Phase or at the end of any other Phase, the Enemy Player Retreats the minimum number of Units needed to restore the limit (10.2.3, p. 5).
+- Fire Areas have a stacking limit equal to their unmodified Fire 2d6 until the end of the Rally Phase (10.2.4, p. 5).
+- After each Player has Retreated Units in the Rally Phase, they may Rally Fatigued Units and flip them to Fresh (10.3.1, p. 5).
+- Barracks provide 1 RP to the Player controlling their Area; Leaders provide RPs equal to Ability (10.3.2–10.3.3, p. 5).
+- British Leaders may not Rally Free State Units, and Free State Leaders may not Rally British Units (10.3.4, p. 5).
+- Leaders and Barracks Rally Units in their own and adjacent Areas, except across a Water boundary without a Bridge (10.3.5, p. 5).
+- Free Rally: at the end of the Rally Phase, Leaders except Staff Leaders and Wounded Leaders, and British Units with 5 or fewer Fatigued DF, are Rallied for free (10.3.6, p. 5).
+
+### 8.10 Victory, surrender and Court-Martial — verified
+
+- VP markers use the Irish Republic Flag side if VPs are 0 or greater, and the 1916 Union Flag or 1922 Irish Tricolour side if VPs are negative (11.2.2, p. 5).
+- Some scenarios add or subtract Handicap VPs. Extended scenarios adjust Handicap VPs on Turns 6 and 10 in 1916 and Turn 12 in 1922 (11.2.3, p. 5).
+- At the end of Turn 15 in 1916 and Turn 21 in 1922, Rebel Units in all Areas Surrender and Rebel Leaders are Court-Martialled (11.3.1, p. 5).
+- Surrender: place Rebel Leaders in the Surrendered Box and make Escape 2d6s for Rebel Combat Units. Surrendering Combat Units remain in their Area and Control or Contest it for VPs (11.3.2, p. 5).
+- Court-Martial: flip Rebel Leaders in the Captured and Surrendered Boxes to Fresh, including Staff and Wounded Leaders. Make a Court-Martial 1d6 for each, with +2 in 1922, +1 if Wounded, and −1 if marked “X”. If the result is less than or equal to Rank, transfer the Leader to the corresponding Executed Box; if greater than Rank, flip the Leader to Fatigued to show the Court-Martial has occurred (11.3.4, pp. 5–6).
+- Victory thresholds (11.4.2, p. 6):
+  - ≥ 20 VPs: Major Rebel Victory
+  - ≥ 10 VPs: Minor Rebel Victory
+  - > 0 VPs: Marginal Rebel Victory
+  - = 0 VPs: Draw
+  - < 0 VPs: Marginal Government Victory
+  - ≤ −10 VPs: Minor Government Victory
+  - ≤ −20 VPs: Major Government Victory
+
+### 8.11 Scenario instructions — verified
+
+For **12.2 The Proclamation of the Republic** (pp. 6–7):
+- 12.2.3, Turns 2–3 Movement: no +1 MF to enter Enemy Controlled Areas; Units only need Assault if they end their Movement in an Enemy Controlled Area (p. 6).
+- 12.2.4, Turns 2–3 Retreat: Assaulting Units may Retreat to Areas other than the one they occupied before the Combat Area (p. 6).
+- 12.2.5, Stacking: Rebel Units have a Stacking limit of 20 Units in their Muster Areas on Turn 2 (p. 6).
+- 12.2.6, Convoy: Government Activates Area 24 (North Wall Station) and Assaults Area 05 (Four Courts) in Impulse 0 of Turn 2 (p. 6).
+- 12.2.7, Charge of the Lancers: Government Player Activates Area 11 (Marlborough Barracks) and Assaults Area 02 (Liberty Hall) or Area 03 (GPO) in Impulse 2 of Turn 2 (p. 6).
+- 12.2.8–12.2.11 specify optional set-up and the Government and Rebel set-ups (pp. 6–7). Full counter-by-counter set-up transcription remains to be checked against the counter sheets.
+
+### 8.12 Items that remain dependent on the Player Aid Card or other originals
+
+The Rulebook repeatedly delegates exact values and procedures to the Player Aid Card. These are **not complete from the Rulebook alone**:
+
+- Event Chart and Event results (5.1.1).
+- Movement Chart and movement costs (8.3.1; 12.2.3).
+- Attack Value and Defence Value Charts (9.2.5, 9.3.3).
+- Combat Results Chart and exact CP results (9.2.5, 9.3.3).
+- Casualty Point Chart (9.4.1).
+- Escape Chart and numerical Escape modifiers (9.4.4, 11.3.2).
+- Fire Chart (10.1.4).
+- Rally Chart and full RP costs/restrictions (10.3.5).
+- Victory Point Chart, including the variable VP entries discussed in Section 5 (11.2.1).
+
+The map, counter sheets and Player Aid Card have not yet been transcribed in this update. The rulebook's prose is now extracted, but the project remains **not approved for implementation** until those remaining sources and the visual checks are complete.
