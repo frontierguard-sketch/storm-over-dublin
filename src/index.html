@@ -9,7 +9,7 @@
 </head>
 <body>
   <header class="topbar">
-    <div><p class="eyebrow">DIGITAL PLAYTEST BUILD · 0.1</p><h1>Storm Over Dublin</h1><p class="subtitle">The Proclamation of the Republic · 1916</p></div>
+    <div><p class="eyebrow">DIGITAL PLAYTEST BUILD · 0.2</p><h1>Storm Over Dublin</h1><p class="subtitle">The Proclamation of the Republic · 1916</p></div>
     <div class="turn-panel" aria-live="polite"><span>TURN</span><strong id="turn-value">2</strong><span>IMPULSE</span><strong id="impulse-value">0</strong><span id="weather-value" class="weather">FAIR</span></div>
   </header>
   <main>
@@ -23,28 +23,35 @@
       <section class="map-panel">
         <div class="panel-heading"><div><p class="eyebrow">GAME MAP</p><h2>Dublin</h2></div><span class="tag">Original map</span></div>
         <div class="map-frame"><img src="../Original_Documents/SOD_3.2_Map_hi.jpg" alt="Storm Over Dublin game map" onerror="this.hidden=true;document.getElementById('map-fallback').hidden=false"><div id="map-fallback" hidden>Map image not found. Check the original document filename and path.</div></div>
-        <p class="hint">Map display only in this build. Area coordinates and ordinary land adjacency have not yet been digitised, so no movement paths are inferred.</p>
+        <p class="hint">Map shown at original scale. Unit placement and movement overlays are the next stage; this build does not invent area coordinates or land adjacency.</p>
       </section>
       <aside class="side-panel">
         <section class="card">
-          <p class="eyebrow">AREA INSPECTOR</p><h2>Selected area</h2>
-          <label for="area-select">Area / entry point</label><select id="area-select"></select>
-          <div class="area-summary"><strong id="area-name">01-1</strong><span id="area-kind">Map area</span></div>
-          <h3>Recorded bridge connections</h3><ul id="bridge-list" class="bridge-list"><li>Select an area to inspect its bridges.</li></ul>
+          <p class="eyebrow">UNIT ROSTER · FIRST DATA SLICE</p><h2>Scenario units</h2>
+          <label for="unit-select">Select a verified unit</label><select id="unit-select"></select>
+          <div id="unit-detail" class="unit-detail" aria-live="polite"></div>
+          <button id="flip-unit" class="secondary full-button" type="button">Flip to fatigued side</button>
+          <p class="hint">One Rulebook example is loaded as a verified demonstration record. The full counter inventory is not yet encoded.</p>
+        </section>
+        <section class="card">
+          <p class="eyebrow">AREA INSPECTOR</p><h2>Bridge zones</h2>
+          <label for="area-select">Known zone / entry point</label><select id="area-select"></select>
+          <div class="area-summary"><strong id="area-name">10-2</strong><span id="area-kind">Map zone</span></div>
+          <h3>Recorded bridge connections</h3><ul id="bridge-list" class="bridge-list"><li>Select a zone to inspect its bridges.</li></ul>
         </section>
         <section class="card">
           <p class="eyebrow">SCENARIO STATUS</p><h2>Starting position</h2>
-          <dl class="facts"><div><dt>Victory points</dt><dd>−31</dd></div><div><dt>Initiative</dt><dd>Rebel</dd></div><div><dt>Scenario</dt><dd>1916</dd></div></dl>
-          <p class="hint">Values from Rulebook §12.2.1. Unit placement and full turn resolution are not implemented yet.</p>
+          <dl class="facts"><div><dt>Victory points</dt><dd>−31</dd></div><div><dt>Initiative</dt><dd>Rebel</dd></div><div><dt>Turn / impulse</dt><dd>2 / 0</dd></div><div><dt>Weather</dt><dd>Fair</dd></div></dl>
+          <p class="hint">Rulebook §12.2.1. Turn 6: +20 Handicap VPs; Turn 10: +5 if play continues.</p>
         </section>
         <section class="card">
-          <p class="eyebrow">BUILD NOTES</p><h2>Known limits</h2>
-          <ul class="limits"><li>Bridge links are loaded from the supplied CSV.</li><li>Bridge links are treated as bidirectional.</li><li>Ordinary adjacency is deliberately not guessed.</li><li>No combat, rally, fire or victory calculations yet.</li></ul>
+          <p class="eyebrow">BUILD NOTES</p><h2>Current limits</h2>
+          <ul class="limits"><li>Bridge graph loaded from the supplied CSV; zone matches are exact.</li><li>Unit selection and Fresh / Fatigued face inspection now work.</li><li>No map placement, movement, combat, rally or fire resolution yet.</li></ul>
         </section>
       </aside>
     </div>
   </main>
-  <footer>Storm Over Dublin · Prototype 0.1 · Rules and data remain traceable to the source documents.</footer>
+  <footer>Storm Over Dublin · Prototype 0.2 · Source-backed data only; unresolved rules remain out of the engine.</footer>
   <script type="module" src="./app.js"></script>
 </body>
 </html>
