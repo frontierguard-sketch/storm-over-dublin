@@ -260,3 +260,6 @@ These rules clarify how the counter faces should be read:
 6. The AF eligibility rule confirms that AF 0 Combat Units cannot ordinarily Lead an Assault. Keep the previously recorded Turn 2 Convoy instruction as its scenario-specific exception; do not broaden it.
 
 This section is a transcription guide, not a completed reinspection of every counter. The four counter sheets still require close image proofing and physical face-pairing verification.
+
+
+**Cross-reference update (8 December 2026):** `docs/rules-transcription.md` Section 8.3 now summarises the British, Free State and Rebel faction markings, reinforcement colour coding, and nationality artwork described in Rulebook 3.1.4 and 3.1.7–3.1.8. The detailed passage in Section 8.14 remains explicitly marked as user-supplied pending direct visual comparison with printed page 2. These rules help classify counter faces but do not establish front/reverse pairings.
