@@ -1,0 +1,149 @@
+# Counter sheets — visual transcription (first pass)
+
+**Game:** Storm Over Dublin 3.2  
+**Status:** Visual first pass; not approved for implementation.  
+**Sources:** Four PNGs in `Original_Documents/`: Government Front, Government Reverse, Rebel Front, Rebel Reverse. These are the four pages rendered from the consolidated `Counters.pdf`.
+
+## Conventions and limits
+
+Entries are recorded in sheet reading order (left block, then right block; top to bottom). The complete printed number string is preserved as seen. A coloured square number is recorded separately (e.g. “red 2; 3-5”). Colours and letter suffixes are not assigned a game meaning here. Repeated counters are retained. Reverse sheets are transcribed independently: grid position alone is not treated as proof of a front/reverse pairing. This is a whole-sheet visual transcription; small text and some symbols need enlarged-crop proofing.
+
+## 1. Government Front
+
+### Left block
+
+| Row | Labels and printed values, left to right |
+|---|---|
+| 1 | Kennard (red 2; 3-5); Somerville (red 2; 2-5); Vane (yellow 2; 2-4); Army Sch (1-4-5); Bomb Sch (1-4-5); Daimler (1-3-6) ×3 |
+| 2 | RIC Cadets (1-5-5); 1st AVTC (1-5-5); Cowan (red 1; 3-1); Friend (red 1; 5-2); Lowe (red 3; 4-3); Maxwell (red 2; 5-2); Price (red 2; 2-3); Wimborne (red 1; 6-2) |
+| 3 | Helga (2-2-0); A Coy (1-4-5); B Coy (1-4-5); C Coy (1-4-5); D Coy (1-4-5); Colthurst (yellow 1; 1-5); A Coy (red 2; 7-5); B Coy (red 2; 7-5) |
+| 4 | C Coy (2-7-5); D Coy (2-7-5); Convoy (0-2-7); 3/1st City (2-6-7); 3/1st CLY (2-6-7); 3/1st WHY (2-6-7); 5th RIL (2-6-7); 12th PWRL (2-6-7) |
+| 5 | A Coy (1-5-5); B Coy (1-5-5); C Coy (1-5-5); D Coy (1-5-5); Portal (yellow 2; 3-4); 144th RFA (3-2-3); 145th RFA (3-2-3); McClintock (yellow 2; 3-4) |
+| 6 | Beddoes (yellow 1; 3-4); Sandbach (red 1; 5-3); Blackader (yellow 2; 4-4); Carleton (yellow 1; 4-4); Maconchy (yellow 1; 3-4); Ind Coy (red 2; 8-4) ×2; Peel (red 3; 3-3) |
+| 7 | Boyd (red 3; 5-3); FitzAlan (1-6-1); Macready (red 2; 5-2); Sandys (red 2; 3-4); 1st RHA (3-10-6); 2/30th RFA (5-15-4); 2/36th RFA (5-15-4); 5th RGA (7-10-2) |
+| 8 | Bristol (3-2-0) ×2; Whippet (5-7-4) ×2; Pratt (yellow 2; 2-6); Peerless (3-4-6) ×2; Rolls-Royce (2-5-7) |
+| 9 | Rolls-Royce (2-5-7); Skinner (yellow 2; 4-5); Lancia (1-3-7) ×2; 1st Leics (5-15-5); 1st Norths (5-15-5); 2nd Loyal (5-15-5); 2nd RWFus (5-15-5) |
+| 10 | Oldman (yellow 2; 4-4); Lancia (1-3-7) ×2; 1st CSri (5-15-5); 1st LanFus (5-15-5); 1st OBL (5-15-5); 1st Wilts (5-15-5); 2nd Border (5-15-5) |
+| 11 | Headlam (yellow 3; 3-5); Lancia (1-3-7) ×2; 2nd Berks (5-15-5); 2nd Kings (5-15-5); 2nd KSLI (5-15-5); 2nd Welch (5-15-5); 2nd Worcs (5-15-5) |
+
+### Right block
+
+| Row | Labels and printed values, left to right |
+|---|---|
+| 1 | Lancia (1-3-7) ×8 |
+| 2 | Peerless (3-4-6) ×2; Rolls-Royce (2-5-7) ×4; Dalton (red 3; 3-3); Lawlor (red 2; 2-3) |
+| 3 | 18-pdr (3-2-2) ×4; Bolster (yellow 1; 2-5); Byrne (yellow 2; 2-5); P Daly (red 2; 4-3); Leonard (yellow 2; 3-4) |
+| 4 | McManus (red 3; 4-4); P O'Connor (yellow 2; 2-4); 1st Guard–5th Guard (4-15-4 each); Béaslaí (red 1; 4-3) [spelling/diacritic check] |
+| 5 | Collins (red 3; 6-3); Cosgrave (red 1; 5-2); Mulcahy (red 3; 5-3); O'Duffy (red 2; 4-2); Volunteers (1-5-3) ×4 |
+| 6–7 | Volunteers (1-5-3) ×16 |
+| 8 | Volunteers (1-5-3) ×4; Ennis (red 2; 4-4); 1st Dublin–5th Dublin (3-12-4 each) |
+
+Three lower rows of the right block contain Fire markers (24 visible), labelled **Fire**.
+
+## 2. Government Reverse
+
+### Left block
+
+| Row | Labels and printed values, left to right |
+|---|---|
+| 1 | ACC (2) ×8 |
+| 2 | AC (red 1); AC (red 2); ACC (3) ×4; ACC (2) ×2 |
+| 3 | Dublin Gd (yellow 2); Dublin Gd (red 1); Dublin Gd (yellow 2); Dublin Gd (yellow 1); AC (1) ×4 |
+| 4 | HQ (red 0); Dublin Gd (8) ×5; Dublin Gd (yellow 2); Dublin Gd (red 2) |
+| 5 | HQ (3) ×4; HQ (red 1); HQ (red 2); HQ (red 0); HQ (red 2) |
+| 6 | HQ (3) ×8 |
+| 7 | HQ (3) ×8 |
+| 8 | 2nd Eastern (6) ×6; HQ (red 1); HQ (3) |
+| 9 | Ruin markers ×24, labelled **Ruin** |
+
+### Right block
+
+| Row | Labels and printed values, left to right |
+|---|---|
+| 1 | Dublin: 9 2 C; 8 2 C; 7 2 C; 7 2 K; 3 2 B; 3 2 K; 3 1 B; 1 [colour/letter details need crop check] |
+| 2 | Ireland: red 0; red 1; blue 10/red 1/D; blue 4/red 2/C; blue 4/red 0/D; red 0; Dublin: 3 3 K; Dublin: 3 |
+| 3 | 3rd RIRif (4) ×2; 3rd RIRif (yellow 1); 3rd Irish (2) ×5; Royal Navy (blue 6/red 1/D) |
+| 4 | 6th RCR (3) ×5; 6th RCR (1); 3rd RIRif (4) ×2 |
+| 5 | 15th Bde (blue 5/yellow 2/B); 5th RAB (blue 4/red 1/A) ×2; 3rd Bde (blue 3/yellow 2/C); 10th RDFus (3) ×4 |
+| 6 | DA (blue 15/red 2/K); 178th Bde (blue 7/red 4/K; blue 6/red 4/K; blue 6/yellow 1/K); 177th Bde (blue 8/red 1/K); 176th Bde (blue 10/yellow 2/K); 59th Div (blue 12/red 0/K); 25th Bde (blue 5/yellow 1/C) |
+| 7 | RADD (5); RADD (8) ×2; RADD (5); RADD (red 1); Ireland (red 1); Ireland (red 0); Ireland (red 2) |
+| 8 | 5th ACC (3); 5th ACC (2) ×2; 5th ACC (yellow 2); 3rd Tank (4) ×2; RAF (1) ×2 |
+| 9 | 14th Bde (8) ×5; 14th Bde (2) ×2; 14th Bde (yellow 2); 5th ACC (3) |
+| 10 | 24th Bde (8) ×5; 24th Bde (2) ×2; 24th Bde (yellow 2) |
+| 11 | 25th Bde (8) ×5; 25th Bde (2) ×2; 25th Bde (yellow 3) |
+
+Government reverse counters include coloured number blocks and letter suffixes. These are copied as visible, not interpreted.
+
+## 3. Rebel Front
+
+### Left block
+
+| Row | Labels and printed values, left to right |
+|---|---|
+| 1 | Brennan (yellow 1; 3-3); Casement (1 4 X-1) [check]; Clarke (red 1; 5X-2); Collins (2-2-4); J Connolly (red 3; 5X-2); McLoughlin (yellow 2; 4-4); MacDermott (red 1; 5X-1); MacNeill (red 1; 5-3) |
+| 2 | R O'Connor (red 2; 2-2); O'Rahilly (yellow 2; 4-2); P Pearse (red 1; 6X-2); W Pearse (red 1; 2X-2); G Plunkett (yellow 1; 2-4); J Plunkett (red 2; 5X-1); Traynor (yellow 2; 1-3); Scollan (yellow 1; 4-2) |
+| 3 | Rifles (½-1-3) ×2; Béaslaí (yellow 1; 3-4); E Daly (red 3; 4X-2); P Daly (yellow 2; 1-4); Heuston (red 3; 3X-4); Holohan (yellow 3; 1-4); MacBride (red 3; 4X-2) |
+| 4 | MacDonagh (red 2; 5X-2); O'Hanrahan (red 1; 3X-2); Sweeney (yellow 1; 1-3); de Valera (yellow 2; 4-2); Lemass (yellow 1; 1-4); Malone (red 3; 1-3); J O'Connor (yellow 2; 3-2); Brugha (red 3; 3-2) |
+| 5 | Céannt (red 3; 4X-3); Colbert (red 2; 1X-2); Cosgrave (yellow 1; 1-2); Ashe (yellow 1; 4-3); Mulcahy (red 3; 3-3); S Connolly (yellow 2; 2-3); Mallin (red 2; 4X-3); Poole (yellow 2; 3-3) |
+| 6 | Rolls-Royce (1-2-7); Barrett (yellow 2; 3X-2); Barry (yellow 3; 4-4); Brugha (yellow 3; 3-1); Childers (red 1; 4X-1); de Valera (red 2; 6-3); Derrig (red 1; 5-4); Lemass (red 1; 2-4) |
+| 7 | Lynch (red 3; 5-3); McKelvey (red 1; 5X-2); Mellows (red 1; 5X-3); Moylan (3-5-2); R O'Brien (3-4-2); R O'Connor (red 2; 5X-2); O'Donnell (red 2; 5-3); O'Malley (red 3; 5-4) |
+| 8 | G Plunkett (yellow 1; 4-4); Traynor (red 2; 5-4); Holohan (yellow 3; 4-3); Sweeney (yellow 1; 4-3); J O'Connor (yellow 2; 4-3); Dowling (yellow 2; 4-4); O'Doherty (yellow 1; 4-2); Hanratty (yellow 2; 4-2) |
+
+Special counters in lower left: 1916 Irish Republic 1 VP, 10 VP and Turn; 1922 Irish Republic 1 VP, 10 VP and Turn; Handicap 1 VP and 10 VP; Impulse (sun); Wounded 0 markers ×10.
+
+### Right block
+
+| Rows | Labels and printed values, left to right |
+|---|---|
+| 1–4 | Barricade markers ×32; single barrel illustration; no number visible on front |
+| 5 | A Coy (½-2-3); B Coy (½-2-3); C Coy (½-2-3); D Coy (½-2-3); Cumann (0-1-4) ×2; Fianna (½-1-5); A Coy (½-2-3) |
+| 6 | B Coy (½-2-3); C Coy (½-2-3); D Coy (½-2-3); E Coy (½-2-3); F Coy (½-2-3); G Coy (½-2-3); Cumann (0-1-4); Fianna (½-1-5) |
+| 7 | A Coy (½-2-3); B Coy (½-2-3); C Coy (½-2-3); D Coy (½-2-3); E Coy (½-1-3); F Coy (½-1-3); Cumann (0-1-4); Fianna (½-1-5) |
+| 8 | A Coy (½-2-3); B Coy (½-2-3); C Coy (½-2-3); D Coy (½-1-3); E Coy (½-1-3); F Coy (½-1-3); Cumann (0-1-4); Fianna (½-1-5) |
+| 9 | A Coy (½-1-3); B Coy (½-1-3); C Coy (½-1-3); D Coy (½-1-3); E Coy (½-1-3); F Coy (½-1-3); Markievicz (yellow 1; 2-4); A Coy (red hand; ½-2-3) |
+| 10 | B Coy (red hand; ½-2-3); C Coy (red hand; ½-2-3); D Coy (red hand; ½-2-3); E Coy (red hand; ½-2-3); F Coy (red hand; ½-2-3); Women (red hand; 0-1-4) ×2; Boys (red hand; ½-1-5) |
+
+## 4. Rebel Reverse
+
+### Left block
+
+| Rows | Labels and printed values, left to right |
+|---|---|
+| 1–4 | Barricade markers ×32; two-barrel illustration; value 2 |
+| 5 | 1st Dublin (1); HQ (0) ×3; HQ (1) ×4 |
+| 6 | 1st Dublin (0) ×2; 1st Dublin (1) ×6 |
+| 7 | 2nd Dublin (0) ×5; 2nd Dublin (1) ×3 |
+| 8 | 3rd Dublin (0) ×5; 3rd Dublin (1) ×3 |
+| 9 | 4th Dublin (0) ×5; 4th Dublin (1) ×3 |
+| 10 | ICA (1); ICA (yellow 1); 5th Dublin (0) ×6 |
+| 11 | ICA (0) ×8 |
+
+### Right block
+
+| Row | Labels and printed values, left to right |
+|---|---|
+| 1 | HQ (red 0); HQ (red 0); HQ (yellow 1); HQ (red 2); HQ (red 1); HQ (red 0); HQ (red 0); HQ (red 0) |
+| 2 | Hibernian (yellow 0); HQ (yellow 1); HQ (red 1); HQ (red 0) ×4; HQ (yellow 1); HQ (red 1) |
+| 3 | 2nd Dublin (yellow 2); 1st Dublin (yellow 2) ×2; 1st Dublin (yellow 1); 1st Dublin (yellow 2); 1st Dublin (red 0); Hibernian (red 0) ×2 |
+| 4 | 4th Dublin (yellow 2); 3rd Dublin (yellow 1); 3rd Dublin (yellow 2); 3rd Dublin (red 0); 3rd Dublin (yellow 1); 2nd Dublin (red 0) ×2; 2nd Dublin (red 1) |
+| 5 | ICA (yellow 1) ×3; 5th Dublin (yellow 2); 5th Dublin (red 0); 4th Dublin (red 0); 4th Dublin (yellow 1); 4th Dublin (yellow 2) |
+| 6 | HQ (red 0) ×2; HQ (red 1); HQ (red 0); HQ (yellow 2) ×2; HQ (yellow 1) ×2 |
+| 7 | HQ (red 2); HQ (red 1) ×2; HQ (yellow 2); HQ (red 2); HQ (red 0) ×2; HQ (red 2) |
+| 8 | ICA (yellow 1); 5th Dublin (red 0); 4th Dublin (yellow 1); 3rd Dublin (yellow 1); 2nd Dublin (red 0); 1st Dublin (yellow 2); HQ (red 1); HQ (red 0) |
+
+Special counters in lower right: No Rally / +2 Escape / +1 Court-Martial ×10; 1916 Turn, -10 VP and -1 VP; 1922 Turn, -10 VP and -1 VP; Impulse (storm/lightning); Handicap -10 VP and -1 VP.
+
+## 5. Scenario set-up cross-check
+
+Compare the counter identities with Rulebook 12.2.9–12.2.11, already transcribed in `docs/rules-transcription.md`. The scenario list is not a complete counter inventory and must not be used to infer missing counter values. Relevant Government labels include the named Leaders, companies, RIC Cadets, Convoy, 3rd Irish, 3rd RIRif, 6th RCR, 10th RDFus and Guards. Relevant Rebel labels include HQ, ICA, Hibernian, 1st–5th Dublin, named Leaders, Companies, Cumann and Fianna.
+
+## 6. Open verification tasks
+
+1. Confirm front/reverse pairings using actual sheet registration/alignment; do not pair by assumption.
+2. Inspect enlarged crops for small Leader names and symbols, particularly values containing `X`, letter suffixes and the first Government reverse row.
+3. Confirm the meaning of coloured number boxes and reverse-side letter/number codes from the Rulebook/PAC before interpreting them.
+4. Check repeated-counter quantities against the original page images.
+5. Cross-check all special marker types and quantities against Rulebook and Player Aid references.
+6. Reconcile scenario set-up names against the counter register and log any mismatch as a discrepancy.
+
+**Authority note:** This is a first visual transcription from the four PNGs at whole-sheet display scale. It is not a final high-magnification proofread. The four PNGs and consolidated `Counters.pdf` remain authoritative. Do not use this document as implementation-ready game data until the open checks are completed and the user approves the transcription.
