@@ -1,16 +1,16 @@
 # Source inventory
 
-The project source bundle supplied for *Storm Over Dublin* contains:
+The project source bundle supplied for *Storm Over Dublin* contains. The four counter sheets have since also been rendered as PNGs in `Original_Documents/` for visual inspection:
 
 | Source file | Format | Status |
 |---|---|---|
 | SOD 3.2 Rulebook.pdf | PDF, 10 pages | Identified; full transcription/verification pending |
 | SOD 3.2 Playbook.pdf | PDF, 20 pages | Identified; historical/background only — excluded from rules transcription |
 | SOD 3.2 Player Aid Card.pdf | PDF, 2 pages | User-supplied text transcription recorded in `docs/player-aid-transcription.md`; visual verification pending |
-| SOD 3.2 Counters Government Front.pdf | PDF, 1 page | Identified; counter transcription pending |
-| SOD 3.2 Counters Government Reverse.pdf | PDF, 1 page | Identified; counter transcription pending |
-| SOD 3.2 Counters Rebel Front.pdf | PDF, 1 page | Identified; counter transcription pending |
-| SOD 3.2 Counters Rebel Reverse.pdf | PDF, 1 page | Identified; counter transcription pending |
+| SOD 3.2 Counters Government Front.pdf / PNG | PDF/PNG, 1 page | PNG visually inspected; first-pass transcription in `docs/counter-transcription.md`; close verification pending |
+| SOD 3.2 Counters Government Reverse.pdf / PNG | PDF/PNG, 1 page | PNG visually inspected; first-pass transcription in `docs/counter-transcription.md`; close verification pending |
+| SOD 3.2 Counters Rebel Front.pdf / PNG | PDF/PNG, 1 page | PNG visually inspected; first-pass transcription in `docs/counter-transcription.md`; close verification pending |
+| SOD 3.2 Counters Rebel Reverse.pdf / PNG | PDF/PNG, 1 page | PNG visually inspected; first-pass transcription in `docs/counter-transcription.md`; close verification pending |
 | SOD_3.2_Map_hi.jpg | JPEG, 8280 × 5529 | Identified; full area/adjacency extraction pending |
 
 ## Handling policy
@@ -41,3 +41,8 @@ On 8 December 2026, the eight source files in `Original_Documents/` were checked
 | SOD_3.2_Map_hi.jpg | `31b681ed6b304129026d7d21fb7d52c505b88648` |
 
 This confirms the reviewed archive files are byte-for-byte the same source objects committed in `Original_Documents/`. The full transcription and line-by-line verification are still pending; the original files remain authoritative. The Playbook is deliberately excluded from rules extraction as historical/background material.
+
+
+## Counter image verification
+
+The four counter PNGs were retrieved directly from GitHub and visually inspected on 8 December 2026. A first-pass visual transcription is recorded in `docs/counter-transcription.md`. This is not yet a high-magnification proofread; front/reverse pairings, small text, coloured number codes and marker counts remain subject to verification. The original PDFs and consolidated `Counters.pdf` remain authoritative.
