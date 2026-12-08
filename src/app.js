@@ -133,3 +133,19 @@ unitSelect.addEventListener("change", () => { fatigued = false; renderUnit(); })
 $("flip-unit").addEventListener("click", () => { fatigued = !fatigued; renderUnit(); });
 unitSelect.value = UNITS[0]?.id ?? "";
 renderUnit();
+
+// Map zoom: resize the image stage so the map frame can scroll in both directions.
+const zoomRange = $("map-zoom-range");
+const mapStage = $("map-stage");
+let mapZoom = 100;
+function setMapZoom(value) {
+  mapZoom = Math.max(50, Math.min(300, Math.round(value / 10) * 10));
+  zoomRange.value = String(mapZoom);
+  $("zoom-value").textContent = `${mapZoom}%`;
+  mapStage.style.width = `${mapZoom}%`;
+}
+$("zoom-out").addEventListener("click", () => setMapZoom(mapZoom - 10));
+$("zoom-in").addEventListener("click", () => setMapZoom(mapZoom + 10));
+$("zoom-reset").addEventListener("click", () => setMapZoom(100));
+zoomRange.addEventListener("input", event => setMapZoom(Number(event.target.value)));
+setMapZoom(100);
