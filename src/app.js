@@ -158,7 +158,6 @@ function renderUnit() {
   const stats = fatigued ? unit.fatigued : unit.fresh;
   const heading = document.createElement("div");
   heading.className = "unit-face";
-  heading.innerHTML = "";
   const name = document.createElement("strong");
   name.textContent = unit.name;
   const side = document.createElement("span");
@@ -191,18 +190,77 @@ $("flip-unit").addEventListener("click", () => { fatigued = !fatigued; renderUni
 unitSelect.value = UNITS[0]?.id ?? "";
 renderUnit();
 
-// Map zoom: resize the image stage so the map frame can scroll in both directions.
+// Map zoom and pan. Zoom preserves the map point beneath the cursor.
 const zoomRange = $("map-zoom-range");
+const mapFrame = document.querySelector(".map-frame");
 const mapStage = $("map-stage");
 let mapZoom = 100;
-function setMapZoom(value) {
-  mapZoom = Math.max(50, Math.min(300, Math.round(value / 10) * 10));
+
+function setMapZoom(value, anchorX = mapFrame.clientWidth / 2, anchorY = mapFrame.clientHeight / 2) {
+  const nextZoom = Math.max(50, Math.min(300, Math.round(value / 10) * 10));
+  if (nextZoom === mapZoom) return;
+  const ratio = nextZoom / mapZoom;
+  const frameRect = mapFrame.getBoundingClientRect();
+  const x = anchorX;
+  const y = anchorY;
+  const contentX = mapFrame.scrollLeft + x;
+  const contentY = mapFrame.scrollTop + y;
+  mapZoom = nextZoom;
+  mapStage.style.width = `${mapZoom}%`;
+  mapFrame.scrollLeft = contentX * ratio - x;
+  mapFrame.scrollTop = contentY * ratio - y;
   zoomRange.value = String(mapZoom);
   $("zoom-value").textContent = `${mapZoom}%`;
-  mapStage.style.width = `${mapZoom}%`;
+  $("zoom-out").disabled = mapZoom <= 50;
+  $("zoom-in").disabled = mapZoom >= 300;
 }
+
 $("zoom-out").addEventListener("click", () => setMapZoom(mapZoom - 10));
 $("zoom-in").addEventListener("click", () => setMapZoom(mapZoom + 10));
-$("zoom-reset").addEventListener("click", () => setMapZoom(100));
+$("zoom-reset").addEventListener("click", () => {
+  setMapZoom(100);
+  mapFrame.scrollTo({ left: 0, top: 0, behavior: "smooth" });
+});
 zoomRange.addEventListener("input", event => setMapZoom(Number(event.target.value)));
+
+// Mouse wheel zooms while the pointer is over the map; Shift+wheel pans horizontally.
+mapFrame.addEventListener("wheel", event => {
+  if (event.shiftKey) {
+    mapFrame.scrollLeft += event.deltaY;
+    return;
+  }
+  event.preventDefault();
+  const rect = mapFrame.getBoundingClientRect();
+  const factor = event.deltaY < 0 ? 1.1 : 1 / 1.1;
+  setMapZoom(mapZoom * factor, event.clientX - rect.left, event.clientY - rect.top);
+}, { passive: false });
+
+// Drag the map with the mouse when zoomed in.
+let dragStart = null;
+mapFrame.addEventListener("pointerdown", event => {
+  if (event.pointerType !== "mouse" || event.button !== 0 || mapZoom <= 100) return;
+  dragStart = {
+    x: event.clientX, y: event.clientY,
+    left: mapFrame.scrollLeft, top: mapFrame.scrollTop,
+    pointerId: event.pointerId
+  };
+  mapFrame.setPointerCapture(event.pointerId);
+  mapFrame.classList.add("is-dragging");
+});
+mapFrame.addEventListener("pointermove", event => {
+  if (!dragStart || event.pointerId !== dragStart.pointerId) return;
+  mapFrame.scrollLeft = dragStart.left - (event.clientX - dragStart.x);
+  mapFrame.scrollTop = dragStart.top - (event.clientY - dragStart.y);
+});
+function stopMapDrag(event) {
+  if (!dragStart || event.pointerId !== dragStart.pointerId) return;
+  dragStart = null;
+  mapFrame.classList.remove("is-dragging");
+}
+mapFrame.addEventListener("pointerup", stopMapDrag);
+mapFrame.addEventListener("pointercancel", stopMapDrag);
+mapFrame.addEventListener("lostpointercapture", () => {
+  dragStart = null;
+  mapFrame.classList.remove("is-dragging");
+});
 setMapZoom(100);
