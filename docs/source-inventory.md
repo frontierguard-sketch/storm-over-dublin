@@ -46,3 +46,8 @@ This confirms the reviewed archive files are byte-for-byte the same source objec
 ## Counter image verification
 
 The four counter PNGs were retrieved directly from GitHub and visually inspected on 8 December 2026. A first-pass visual transcription is recorded in `docs/counter-transcription.md`. This is not yet a high-magnification proofread; front/reverse pairings, small text, coloured number codes and marker counts remain subject to verification. The original PDFs and consolidated `Counters.pdf` remain authoritative.
+
+
+## Scenario/counter reconciliation update
+
+A first-pass label reconciliation has now been added to Section 9 of `docs/counter-transcription.md`, using Rulebook 12.2.8–12.2.11 (printed pp. 6–7). The principal Government and Rebel formation, Leader and Company labels are represented somewhere on the counter sheets. This does **not** prove physical front/reverse pairings or a complete counter-by-counter inventory. In particular, the Rebel 5th Dublin formation is visible on a reverse face but has no front face explicitly labelled “5th Dublin”; its front pairing remains unresolved. Counter-sheet counts and small reverse-side codes remain provisional pending close proofing.
