@@ -28,12 +28,21 @@ function renderArea() {
     return;
   }
   for (const [a,b,note] of matches) {
+    const destination = a === zone ? b : a;
     const li = document.createElement("li");
-    const strong = document.createElement("strong");
-    strong.textContent = a === zone ? b : a;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "bridge-destination secondary";
+    button.textContent = destination;
+    button.setAttribute("aria-label", `Inspect connected zone ${destination}`);
+    button.addEventListener("click", () => {
+      areaSelect.value = destination;
+      renderArea();
+      areaSelect.focus();
+    });
     const small = document.createElement("small");
     small.textContent = note || "Recorded bridge";
-    li.append(strong, small);
+    li.append(button, small);
     list.append(li);
   }
 }
