@@ -62,7 +62,7 @@ Three lower rows of the right block contain Fire markers (24 visible), labelled 
 |---|---|
 | 1 | Dublin: 9 2 C; 8 2 C; 7 2 C; 7 2 K; 3 2 B; 3 2 K; 3 1 B; 1 [colour/letter details need crop check] |
 | 2 | Ireland: red 0; red 1; blue 10/red 1/D; blue 4/red 2/C; blue 4/red 0/D; red 0; Dublin: 3 3 K; Dublin: 3 |
-| 3 | 3rd RIRif (4) ×2; 3rd RIRif (yellow 1); 3rd Irish (2) ×5; Royal Navy (blue 6/red 1/D) |
+| 3 | 3rd RIRif (4) ×2; 3rd RIRif (yellow 1); 3rd Irish (2) ×4; Royal Navy (blue 6/red 1/D) |
 | 4 | 6th RCR (3) ×5; 6th RCR (1); 3rd RIRif (4) ×2 |
 | 5 | 15th Bde (blue 5/yellow 2/B); 5th RAB (blue 4/red 1/A) ×2; 3rd Bde (blue 3/yellow 2/C); 10th RDFus (3) ×4 |
 | 6 | DA (blue 15/red 2/K); 178th Bde (blue 7/red 4/K; blue 6/red 4/K; blue 6/yellow 1/K); 177th Bde (blue 8/red 1/K); 176th Bde (blue 10/yellow 2/K); 59th Div (blue 12/red 0/K); 25th Bde (blue 5/yellow 1/C) |
@@ -123,7 +123,7 @@ Special counters in lower left: 1916 Irish Republic 1 VP, 10 VP and Turn; 1922 I
 | Row | Labels and printed values, left to right |
 |---|---|
 | 1 | HQ (red 0); HQ (red 0); HQ (yellow 1); HQ (red 2); HQ (red 1); HQ (red 0); HQ (red 0); HQ (red 0) |
-| 2 | Hibernian (yellow 0); HQ (yellow 1); HQ (red 1); HQ (red 0) ×4; HQ (yellow 1); HQ (red 1) |
+| 2 | Hibernian (yellow 0); HQ (yellow 1); HQ (red 1); HQ (red 0) ×3; HQ (yellow 1); HQ (red 1) |
 | 3 | 2nd Dublin (yellow 2); 1st Dublin (yellow 2) ×2; 1st Dublin (yellow 1); 1st Dublin (yellow 2); 1st Dublin (red 0); Hibernian (red 0) ×2 |
 | 4 | 4th Dublin (yellow 2); 3rd Dublin (yellow 1); 3rd Dublin (yellow 2); 3rd Dublin (red 0); 3rd Dublin (yellow 1); 2nd Dublin (red 0) ×2; 2nd Dublin (red 1) |
 | 5 | ICA (yellow 1) ×3; 5th Dublin (yellow 2); 5th Dublin (red 0); 4th Dublin (red 0); 4th Dublin (yellow 1); 4th Dublin (yellow 2) |
@@ -158,3 +158,14 @@ The four PNGs were reopened at full display resolution. This confirmed three err
 - Rebel Reverse: there are **15 No Rally / +2 Escape / +1 Court-Martial** markers visible (three groups/rows of five), not 10.
 
 These are direct visual corrections, not interpretations of what the symbols do. The earlier entries above have been amended accordingly. Further close inspection is still needed for all small text and coloured reverse-side codes.
+
+
+### Additional count corrections from full-sheet cell recount
+
+A second count check against the visible 8-column grid corrected two transcription counts:
+- Government Reverse, right block, row 3: **3rd Irish (2) ×4**, not ×5.
+- Rebel Reverse, right block, row 2: **HQ red 0 ×3** (between the red 1 and yellow 1 counters), not ×4.
+
+### Counter value semantics
+
+The three-part values printed on the fronts (for example `5-15-5`, `½-2-3`, or `1-3-7`) are recorded literally. Their field order and precise meaning must be confirmed from the Rulebook glossary/rules before data modelling. Coloured square numbers and reverse-side letter codes likewise remain literal printed data pending source definition.
