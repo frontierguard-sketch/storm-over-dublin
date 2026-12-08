@@ -16,3 +16,7 @@ main{padding:22px clamp(14px,3vw,42px)}.toolbar{display:flex;align-items:center;
 /* Bridge inspector navigation */
 .bridge-destination{align-self:flex-start;min-width:76px;padding:5px 9px;text-align:left;font-weight:700}
 .bridge-list li{align-items:flex-start}
+
+
+/* Partial named-area index */
+.named-area-detail{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:12px}.named-area-detail>strong{font:600 17px Georgia,serif}.named-area-detail .hint{flex-basis:100%;margin:0}.area-endpoints{display:flex;gap:7px;flex-wrap:wrap;width:100%}.area-endpoints button{padding:5px 9px;font-size:12px}
