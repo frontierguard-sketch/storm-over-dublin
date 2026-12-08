@@ -1,6 +1,7 @@
 import { BRIDGES } from "../data/bridges.js";
 import { UNITS } from "../data/units.js";
 import { SCENARIO_SETUP_1916 } from "../data/scenario-1916.js";
+import { MAP_AREAS } from "../data/map-areas.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -46,6 +47,53 @@ function renderArea() {
     list.append(li);
   }
 }
+// Named area index: only places explicitly named in the 1916 set-up are included.
+const namedAreaSelect = $("named-area-select");
+const namedAreaDetail = $("named-area-detail");
+for (const area of MAP_AREAS) {
+  const option = document.createElement("option");
+  option.value = area.id;
+  option.textContent = `${area.id} · ${area.name}`;
+  namedAreaSelect.append(option);
+}
+function renderNamedArea() {
+  const area = MAP_AREAS.find(item => item.id === namedAreaSelect.value);
+  namedAreaDetail.replaceChildren();
+  if (!area) return;
+  const title = document.createElement("strong");
+  title.textContent = `${area.id} · ${area.name}`;
+  const sides = document.createElement("span");
+  sides.className = "face-tag";
+  sides.textContent = area.sides.join(" / ");
+  const endpoints = zones.filter(zone => zone.split("-")[0].replace(/^0+/, "") === area.id.replace(/^0+/, ""));
+  const note = document.createElement("p");
+  note.className = "hint";
+  note.textContent = endpoints.length
+    ? `Recorded bridge endpoint${endpoints.length > 1 ? "s" : ""}: ${endpoints.join(", ")}. Select one to inspect its bridge links.`
+    : "No bridge endpoint for this area appears in the current bridge register.";
+  namedAreaDetail.append(title, sides, note);
+  if (endpoints.length) {
+    const links = document.createElement("div");
+    links.className = "area-endpoints";
+    for (const endpoint of endpoints) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "secondary";
+      button.textContent = endpoint;
+      button.addEventListener("click", () => {
+        areaSelect.value = endpoint;
+        renderArea();
+        areaSelect.focus();
+      });
+      links.append(button);
+    }
+    namedAreaDetail.append(links);
+  }
+}
+namedAreaSelect.addEventListener("change", renderNamedArea);
+namedAreaSelect.value = MAP_AREAS[0]?.id ?? "";
+renderNamedArea();
+
 areaSelect.addEventListener("change", renderArea);
 areaSelect.value = zones.includes("10-2") ? "10-2" : zones[0];
 renderArea();
