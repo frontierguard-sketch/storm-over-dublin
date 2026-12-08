@@ -5,7 +5,7 @@ The project source bundle supplied for *Storm Over Dublin* contains:
 | Source file | Format | Status |
 |---|---|---|
 | SOD 3.2 Rulebook.pdf | PDF, 10 pages | Identified; full transcription/verification pending |
-| SOD 3.2 Playbook.pdf | PDF, 20 pages | Identified; full transcription/verification pending |
+| SOD 3.2 Playbook.pdf | PDF, 20 pages | Identified; historical/background only — excluded from rules transcription |
 | SOD 3.2 Player Aid Card.pdf | PDF, 2 pages | Identified; full transcription/verification pending |
 | SOD 3.2 Counters Government Front.pdf | PDF, 1 page | Identified; counter transcription pending |
 | SOD 3.2 Counters Government Reverse.pdf | PDF, 1 page | Identified; counter transcription pending |
@@ -18,7 +18,7 @@ The project source bundle supplied for *Storm Over Dublin* contains:
 - The supplied game materials are the authoritative rules source.
 - Preserve original terminology, charts, exceptions and scenario wording.
 - Record page/chart/map references for each transcription entry.
-- Do not silently reconcile discrepancies. Mark unresolved items `(?)` and request a ruling.
+- Do not silently reconcile discrepancies. Mark source-reading uncertainty `[unclear in source]` or `[verification pending]`; use `[user clarification required]` when a ruling is needed. Preserve printed game-variable symbols such as `?` as game notation, not editorial uncertainty.
 - Do not begin game implementation until the transcription has been checked and approved.
 
 ## Repository copy status
@@ -40,4 +40,4 @@ On 8 December 2026, the eight source files in `Original_Documents/` were checked
 | SOD 3.2 Counters Rebel Reverse.pdf | `0dfdaa8d778136fbe4937876a0c4480f86764173` |
 | SOD_3.2_Map_hi.jpg | `31b681ed6b304129026d7d21fb7d52c505b88648` |
 
-This confirms the reviewed archive files are byte-for-byte the same source objects committed in `Original_Documents/`. The full transcription and line-by-line verification are still pending; the original files remain authoritative.
+This confirms the reviewed archive files are byte-for-byte the same source objects committed in `Original_Documents/`. The full transcription and line-by-line verification are still pending; the original files remain authoritative. The Playbook is deliberately excluded from rules extraction as historical/background material.
