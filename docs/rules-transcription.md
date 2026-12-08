@@ -54,11 +54,12 @@ These are project rulings captured from the user's earlier instructions and appr
 - A defender bonus applies to an assault involving a bridge, following the Player Aid Card ruling.
 - Exact modifier, eligibility conditions and application point in the combat procedure must be transcribed from the Player Aid Card and Rulebook before implementation.
 
-### 3.4 Rally
+### 3.4 Free Rally — discrepancy preserved
 
-- At turn end, British Artillery and Combat Units with 5 or fewer Fatigued DF rally for free.
-- Use the Player Aid Card wording; threshold is `≤ 5`.
-- This is the accepted project ruling where earlier wording was in dispute.
+- The Player Aid Card Sequence of Play says that British Artillery and Combat Units with 5 or fewer Fatigued DF rally for free (threshold: `≤ 5`).
+- Rulebook 10.3.6 uses different wording: British Units with 5 or fewer Fatigued DF.
+- These formulations are not identical. Do not silently treat the Player Aid Card as overriding the Rulebook, or broaden the Rulebook wording to match the card.
+- Preserve both source readings and mark the scope of the free-Rally rule as **[user clarification required]** until the user resolves the discrepancy.
 
 ### 3.5 Turn 2 Convoy instruction
 
