@@ -24,3 +24,20 @@ The project source bundle supplied for *Storm Over Dublin* contains:
 ## Repository copy status
 
 This first repository setup commit records the inventory only. The original PDFs and map image have **not** been uploaded in this commit. Keep the repository private and confirm redistribution rights before making original publisher materials public.
+
+## Repository source verification
+
+On 8 December 2026, the eight source files in `Original_Documents/` were checked against the supplied archive. The local source-file Git blob hashes matched the repository's blob SHAs exactly:
+
+| Source | Git blob SHA |
+|---|---|
+| SOD 3.2 Rulebook.pdf | `9c5614659ea8e6de9d5b9508ef8089d10f2a569f` |
+| SOD 3.2 Playbook.pdf | `f88b4903760b24ca5736ac7238fed43be2f2771e` |
+| SOD 3.2 Player Aid Card.pdf | `e88cd4ba5065e960ad55c2785e570104bd913539` |
+| SOD 3.2 Counters Government Front.pdf | `9941b4170c3cfd45edf60ab07d077bcf985146b0` |
+| SOD 3.2 Counters Government Reverse.pdf | `ea0a209bb48b9ad5bce00005a40949c3af7d1f34` |
+| SOD 3.2 Counters Rebel Front.pdf | `0e153a5cf3ea6523da696e742695544ee77aa4c5` |
+| SOD 3.2 Counters Rebel Reverse.pdf | `0dfdaa8d778136fbe4937876a0c4480f86764173` |
+| SOD_3.2_Map_hi.jpg | `31b681ed6b304129026d7d21fb7d52c505b88648` |
+
+This confirms the reviewed archive files are byte-for-byte the same source objects committed in `Original_Documents/`. The full transcription and line-by-line verification are still pending; the original files remain authoritative.
