@@ -52,8 +52,7 @@ Three lower rows of the right block contain Fire markers (24 visible), labelled 
 | 4 | HQ (red 0); Dublin Gd (8) ×5; Dublin Gd (yellow 2); Dublin Gd (red 2) |
 | 5 | HQ (3) ×4; HQ (red 1); HQ (red 2); HQ (red 0); HQ (red 2) |
 | 6 | HQ (3) ×8 |
-| 7 | HQ (3) ×8 |
-| 8 | 2nd Eastern (6) ×6; HQ (red 1); HQ (3) |
+| 7 | 2nd Eastern (6) ×6; HQ (red 1); HQ (3) |
 | 9 | Ruin markers ×24, labelled **Ruin** |
 
 ### Right block
@@ -183,3 +182,6 @@ The Rulebook's unit definitions now allow some of the literal front-side values 
 For Leader entries above, a coloured square with a number is the first numeric field (Ability); the two following numbers are Rank and MF. It is not a fourth stat. The colour of the square is preserved visually but no independent rules effect is assigned to red/yellow highlighting here.
 
 The interpretation above applies only to counter types covered by those Rulebook definitions. Do not assume that a formation/command reverse counter's single number, colour, or letter suffix has the same meaning. Those reverse-side codes still need their own rule reference.
+
+
+A final vertical-grid recount of the Government Reverse left block also removed an extra duplicated row in the first draft: after the mixed HQ row, there is one full row of eight HQ counters marked 3, followed immediately by the row of six 2nd Eastern counters and two HQ counters. There are not two consecutive full HQ rows marked 3.
