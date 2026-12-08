@@ -4,9 +4,9 @@ A digital implementation and rules reference for the *Storm Over Dublin* board g
 
 ## Project status
 
-**Current stage:** Early implementation — Prototype 0.4. Source transcription and verification continue alongside development.
+**Current stage:** Early implementation — Prototype 0.6. Source transcription and verification continue alongside development.
 
-The first scenario is **The Proclamation of the Republic (1916)**. The browser prototype includes the original map, turn/impulse/weather controls, map zoom and pan, a 58-area numbered index with rulebook-cited names, bridge-zone inspection, one source-verified unit face flip, and a formation-level scenario setup reference. Unverified mechanics remain explicitly unimplemented; this is not yet a complete playable rules engine.
+The first scenario is **The Proclamation of the Republic (1916)**. The browser prototype includes the original map, turn/impulse/weather controls, map zoom and pan, a 58-area numbered index with rulebook-cited names, a map calibration tool for recording and exporting approximate area centre-points, bridge-zone inspection, one source-verified unit face flip, and a formation-level scenario setup reference. Unverified mechanics remain explicitly unimplemented; this is not yet a complete playable rules engine.
 
 ### Map controls
 
@@ -15,6 +15,8 @@ The first scenario is **The Proclamation of the Republic (1916)**. The browser p
 - Hold **Shift** while using the wheel to pan horizontally.
 - Drag the map with the mouse when zoomed in.
 - Select **Reset** to return to the original scale and starting view.
+- Use **Area to position** and **Mark on map** to record an approximate centre-point for an area; markers are saved in this browser.
+- Use **Export positions** to download the recorded centre-points as JSON. These points are not area boundaries and do not imply adjacency.
 
 ## Repository structure
 
