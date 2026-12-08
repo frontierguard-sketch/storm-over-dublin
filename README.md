@@ -6,7 +6,15 @@ A digital implementation and rules reference for the *Storm Over Dublin* board g
 
 **Current stage:** Early implementation — Prototype 0.3. Source transcription and verification continue alongside development.
 
-The first playable scenario is **The Proclamation of the Republic (1916)**. The browser prototype currently includes the original map, turn/impulse/weather controls, bridge-zone inspection, one source-verified unit face flip, and a formation-level scenario setup reference. Unverified mechanics remain explicitly unimplemented; this is not yet a complete playable rules engine.
+The first scenario is **The Proclamation of the Republic (1916)**. The browser prototype includes the original map, turn/impulse/weather controls, map zoom and pan, bridge-zone inspection, one source-verified unit face flip, and a formation-level scenario setup reference. Unverified mechanics remain explicitly unimplemented; this is not yet a complete playable rules engine.
+
+### Map controls
+
+- Use the slider or **+ / −** buttons to change map scale (50%–300%).
+- Use the mouse wheel over the map to zoom towards the pointer.
+- Hold **Shift** while using the wheel to pan horizontally.
+- Drag the map with the mouse when zoomed in.
+- Select **Reset** to return to the original scale and starting view.
 
 ## Repository structure
 
@@ -56,4 +64,7 @@ python -m http.server 8000
 ```
 
 Then open [http://localhost:8000/src/](http://localhost:8000/src/) in your browser. Keep the `Original_Documents/` folder in place so the map image can load.
-\n\n## Browser preview\n\nOnce GitHub Pages has finished publishing, open the [Storm Over Dublin browser prototype](https://frontierguard-sketch.github.io/storm-over-dublin/). The root page redirects to `src/`.\n
+
+## Browser preview
+
+Once GitHub Pages has finished publishing, open the [Storm Over Dublin browser prototype](https://frontierguard-sketch.github.io/storm-over-dublin/). The root page redirects to `src/`.
