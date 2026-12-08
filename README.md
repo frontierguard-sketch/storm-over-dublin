@@ -4,9 +4,9 @@ A digital implementation and rules reference for the *Storm Over Dublin* board g
 
 ## Project status
 
-**Current stage:** Source inventory, transcription and rules verification.
+**Current stage:** Early implementation — Prototype 0.1. Source transcription and verification continue alongside development.
 
-The first playable scenario is planned to be **The Proclamation of the Republic (1916)**. Game implementation must not begin until the source transcription has been checked against the physical game materials and approved.
+The first playable scenario is planned to be **The Proclamation of the Republic (1916)**. Implementation is proceeding in small, reversible slices using only established data. Unverified mechanics remain explicitly unimplemented; the prototype is a working shell, not yet a complete playable rules engine.
 
 ## Repository structure
 
@@ -29,9 +29,9 @@ Original game materials and artwork should remain in this private repository unl
 
 1. Inventory all supplied materials.
 2. Transcribe and verify the materials.
-3. Obtain approval of the transcription.
-4. Build the Stage 1 playable web page.
-5. Test and inspect many random games.
+3. Build a thin playable interface and data model from verified facts.
+4. Add rules incrementally, with tests and source references for each mechanic.
+5. Test and inspect many random games as the rules engine grows.
 6. Re-check the implementation against the rules and correct it.
 7. Add later scenarios and campaign features only after Stage 1 is sound.
 
