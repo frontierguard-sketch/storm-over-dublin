@@ -30,9 +30,9 @@
           <output id="zoom-value" for="map-zoom-range">100%</output>
         </div>
         <div class="map-frame" aria-label="Scrollable game map. Use the wheel to zoom, Shift plus wheel to pan horizontally, or drag when zoomed in.">
-          <div id="map-stage" class="map-stage"><img src="../Original_Documents/SOD_3.2_Map_hi.jpg" alt="Storm Over Dublin game map" draggable="false" onerror="this.hidden=true;document.getElementById('map-fallback').hidden=false"><div id="map-fallback" hidden>Map image not found. Check the original document filename and path.</div></div>
+          <div id="map-stage" class="map-stage"><img src="../Original_Documents/SOD_3.2_Map_hi.jpg" alt="Storm Over Dublin game map" draggable="false" onerror="this.hidden=true;document.getElementById('map-fallback').hidden=false"><div id="map-markers" class="map-markers" aria-label="Marked area locations"></div><div id="map-fallback" hidden>Map image not found. Check the original document filename and path.</div></div>
         </div>
-        <p class="hint">Zoom with the slider, + / − buttons or mouse wheel. Drag the map when zoomed in; hold Shift while using the wheel to pan horizontally.</p>
+        <div class="map-mark-tools"><label for="map-mark-select">Area to position</label><select id="map-mark-select"></select><button id="map-mark-toggle" class="secondary" type="button">Mark on map</button><button id="map-export-points" class="secondary" type="button">Export positions</button><span id="map-mark-status" class="hint" aria-live="polite">No map positions recorded yet.</span></div><p class="hint">Map calibration: choose an area, select Mark on map, then click its approximate centre on the map. Positions are saved in this browser and can be exported. These are location markers, not traced area boundaries.</p>
       </section>
       <aside class="side-panel">
         <section class="card">
