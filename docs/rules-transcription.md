@@ -69,12 +69,12 @@ These are project rulings captured from the user's earlier instructions and appr
 
 | Section | Required work | Status |
 |---|---|---|
-| Rulebook — sequence and phases | Transcribe all steps in order, including timing windows | Pending page-by-page source extraction |
-| Rulebook — movement | Movement allowances, stacking, terrain, zones, water and bridges | Partial rulings only; full transcription pending |
-| Rulebook — combat and assault | Eligibility, procedure, tables, modifiers, results and exceptions | Pending |
-| Rulebook — fatigue and rally | Fatigue creation/removal, rally procedure and restrictions | Partial ruling only; full transcription pending |
+| Rulebook — sequence and phases | Transcribe all steps in order, including timing windows | Core sequence transcribed with page references in Section 8; detailed cross-check still open |
+| Rulebook — movement | Movement allowances, stacking, terrain, zones, water and bridges | Core prose rules transcribed in Section 8; PAC movement costs and map adjacency remain pending |
+| Rulebook — combat and assault | Eligibility, procedure, tables, modifiers, results and exceptions | Core prose procedure transcribed in Section 8; PAC tables and modifiers remain pending |
+| Rulebook — fatigue and rally | Fatigue creation/removal, rally procedure and restrictions | Core prose rules transcribed in Section 8; PAC rally costs remain pending |
 | Rulebook — communications | Full rule, modifiers, timing and exceptions | Pending |
-| Rulebook — victory points | Scoring, thresholds, timing and adjustments | Partial scenario start value only; full transcription pending |
+| Rulebook — victory points | Scoring, thresholds, timing and adjustments | Core prose rules and victory thresholds transcribed in Section 8; PAC VP chart remains pending |
 | Player Aid Card | Every chart, table, modifier and reminder | Partial rally/bridge rulings only; full transcription pending |
 | Government counters | Front/reverse identities and all printed values | Pending |
 | Rebel counters | Front/reverse identities and all printed values | Pending |
@@ -288,4 +288,4 @@ The Rulebook repeatedly delegates exact values and procedures to the Player Aid 
 - Rally Chart and full RP costs/restrictions (10.3.5).
 - Victory Point Chart, including the variable VP entries discussed in Section 5 (11.2.1).
 
-The map, counter sheets and Player Aid Card have not yet been transcribed in this update. The rulebook's prose is now extracted, but the project remains **not approved for implementation** until those remaining sources and the visual checks are complete.
+The Rulebook's core prose rules and the Proclamation scenario's principal instructions have been transcribed in structured, source-cited form. This is not yet a diplomatic word-for-word reproduction of every historical note, example, and scenario set-up list. Those details still need a final pass, alongside the Player Aid Card, map and counter sheets. The project remains **not approved for implementation** until those remaining sources and visual checks are complete.
