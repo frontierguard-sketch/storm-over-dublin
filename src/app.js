@@ -50,11 +50,28 @@ function renderArea() {
 // Named area index: only places explicitly named in the 1916 set-up are included.
 const namedAreaSelect = $("named-area-select");
 const namedAreaDetail = $("named-area-detail");
+const areaGrid = $("area-grid");
 for (const area of MAP_AREAS) {
   const option = document.createElement("option");
   option.value = area.id;
   option.textContent = `${area.id} · ${area.name ?? "Name pending"}`;
   namedAreaSelect.append(option);
+}
+function renderAreaGrid() {
+  areaGrid.replaceChildren();
+  for (const area of MAP_AREAS) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "area-chip";
+    button.textContent = area.id;
+    button.title = `${area.id} · ${area.name ?? "Name pending"}`;
+    button.setAttribute("aria-pressed", String(area.id === namedAreaSelect.value));
+    button.addEventListener("click", () => {
+      namedAreaSelect.value = area.id;
+      renderNamedArea();
+    });
+    areaGrid.append(button);
+  }
 }
 function renderNamedArea() {
   const area = MAP_AREAS.find(item => item.id === namedAreaSelect.value);
@@ -73,6 +90,7 @@ function renderNamedArea() {
     : "No bridge endpoint for this area appears in the current bridge register.";
   note.textContent = [area.note, bridgeText].filter(Boolean).join(" ");
   namedAreaDetail.append(title, source, note);
+  renderAreaGrid();
   if (endpoints.length) {
     const links = document.createElement("div");
     links.className = "area-endpoints";
