@@ -6,7 +6,7 @@
 
 ## Conventions and limits
 
-Entries are recorded in sheet reading order (left block, then right block; top to bottom). The complete printed number string is preserved as seen. A coloured square number is recorded separately (e.g. “red 2; 3-5”). Colours and letter suffixes are not assigned a game meaning here. Repeated counters are retained. Reverse sheets are transcribed independently: grid position alone is not treated as proof of a front/reverse pairing. This is a whole-sheet visual transcription; small text and some symbols need enlarged-crop proofing.
+Entries are recorded in sheet reading order (left block, then right block; top to bottom). The complete printed number string is preserved as seen. A coloured square number is recorded separately (e.g. “red 2; 3-5”). Distinct unit/formation artwork (such as a red hand, flag or regimental badge) is recorded as an image symbol, not as a coloured number. Colours and letter suffixes are not assigned a game meaning here. Repeated counters are retained. Reverse sheets are transcribed independently: grid position alone is not treated as proof of a front/reverse pairing. This is a whole-sheet visual transcription; small text and some symbols need enlarged-crop proofing.
 
 ## 1. Government Front
 
@@ -16,10 +16,10 @@ Entries are recorded in sheet reading order (left block, then right block; top t
 |---|---|
 | 1 | Kennard (red 2; 3-5); Somerville (red 2; 2-5); Vane (yellow 2; 2-4); Army Sch (1-4-5); Bomb Sch (1-4-5); Daimler (1-3-6) ×3 |
 | 2 | RIC Cadets (1-5-5); 1st AVTC (1-5-5); Cowan (red 1; 3-1); Friend (red 1; 5-2); Lowe (red 3; 4-3); Maxwell (red 2; 5-2); Price (red 2; 2-3); Wimborne (red 1; 6-2) |
-| 3 | Helga (2-2-0); A Coy (1-4-5); B Coy (1-4-5); C Coy (1-4-5); D Coy (1-4-5); Colthurst (yellow 1; 1-5); A Coy (red 2; 7-5); B Coy (red 2; 7-5) |
-| 4 | C Coy (2-7-5); D Coy (2-7-5); Convoy (0-2-7); 3/1st City (2-6-7); 3/1st CLY (2-6-7); 3/1st WHY (2-6-7); 5th RIL (2-6-7); 12th PWRL (2-6-7) |
+| 3 | Helga (2-2-0); A Coy (1-4-5); B Coy (1-4-5); C Coy (1-4-5); D Coy (1-4-5); Colthurst (yellow 1; 1-5); A Coy (red hand symbol; 2-7-5); B Coy (red hand symbol; 2-7-5) |
+| 4 | C Coy (red hand symbol; 2-7-5); D Coy (red hand symbol; 2-7-5); Convoy (0-2-7); 3/1st City (2-6-7); 3/1st CLY (2-6-7); 3/1st WHY (2-6-7); 5th RIL (2-6-7); 12th PWRL (2-6-7) |
 | 5 | A Coy (1-5-5); B Coy (1-5-5); C Coy (1-5-5); D Coy (1-5-5); Portal (yellow 2; 3-4); 144th RFA (3-2-3); 145th RFA (3-2-3); McClintock (yellow 2; 3-4) |
-| 6 | Beddoes (yellow 1; 3-4); Sandbach (red 1; 5-3); Blackader (yellow 2; 4-4); Carleton (yellow 1; 4-4); Maconchy (yellow 1; 3-4); Ind Coy (red 2; 8-4) ×2; Peel (red 3; 3-3) |
+| 6 | Beddoes (yellow 1; 3-4); Sandbach (red 1; 5-3); Blackader (yellow 2; 4-4); Carleton (yellow 1; 4-4); Maconchy (yellow 1; 3-4); Ind Coy (red flag/cross symbol; 2-8-4) ×2; Peel (red 3; 3-3) |
 | 7 | Boyd (red 3; 5-3); FitzAlan (1-6-1); Macready (red 2; 5-2); Sandys (red 2; 3-4); 1st RHA (3-10-6); 2/30th RFA (5-15-4); 2/36th RFA (5-15-4); 5th RGA (7-10-2) |
 | 8 | Bristol (3-2-0) ×2; Whippet (5-7-4) ×2; Pratt (yellow 2; 2-6); Peerless (3-4-6) ×2; Rolls-Royce (2-5-7) |
 | 9 | Rolls-Royce (2-5-7); Skinner (yellow 2; 4-5); Lancia (1-3-7) ×2; 1st Leics (5-15-5); 1st Norths (5-15-5); 2nd Loyal (5-15-5); 2nd RWFus (5-15-5) |
@@ -89,7 +89,7 @@ Government reverse counters include coloured number blocks and letter suffixes. 
 | 7 | Lynch (red 3; 5-3); McKelvey (red 1; 5X-2); Mellows (red 1; 5X-3); Moylan (3-5-2); R O'Brien (3-4-2); R O'Connor (red 2; 5X-2); O'Donnell (red 2; 5-3); O'Malley (red 3; 5-4) |
 | 8 | G Plunkett (yellow 1; 4-4); Traynor (red 2; 5-4); Holohan (yellow 3; 4-3); Sweeney (yellow 1; 4-3); J O'Connor (yellow 2; 4-3); Dowling (yellow 2; 4-4); O'Doherty (yellow 1; 4-2); Hanratty (yellow 2; 4-2) |
 
-Special counters in lower left: 1916 Irish Republic 1 VP, 10 VP and Turn; 1922 Irish Republic 1 VP, 10 VP and Turn; Handicap 1 VP and 10 VP; Impulse (sun); Wounded 0 markers ×10.
+Special counters in lower left: 1916 Irish Republic 1 VP, 10 VP and Turn; 1922 Irish Republic 1 VP, 10 VP and Turn; Handicap 1 VP and 10 VP; Impulse (sun); Wounded 0 markers ×15.
 
 ### Right block
 
@@ -131,7 +131,7 @@ Special counters in lower left: 1916 Irish Republic 1 VP, 10 VP and Turn; 1922 I
 | 7 | HQ (red 2); HQ (red 1) ×2; HQ (yellow 2); HQ (red 2); HQ (red 0) ×2; HQ (red 2) |
 | 8 | ICA (yellow 1); 5th Dublin (red 0); 4th Dublin (yellow 1); 3rd Dublin (yellow 1); 2nd Dublin (red 0); 1st Dublin (yellow 2); HQ (red 1); HQ (red 0) |
 
-Special counters in lower right: No Rally / +2 Escape / +1 Court-Martial ×10; 1916 Turn, -10 VP and -1 VP; 1922 Turn, -10 VP and -1 VP; Impulse (storm/lightning); Handicap -10 VP and -1 VP.
+Special counters in lower right: No Rally / +2 Escape / +1 Court-Martial ×15; 1916 Turn, -10 VP and -1 VP; 1922 Turn, -10 VP and -1 VP; Impulse (storm/lightning); Handicap -10 VP and -1 VP.
 
 ## 5. Scenario set-up cross-check
 
@@ -147,3 +147,14 @@ Compare the counter identities with Rulebook 12.2.9–12.2.11, already transcrib
 6. Reconcile scenario set-up names against the counter register and log any mismatch as a discrepancy.
 
 **Authority note:** This is a first visual transcription from the four PNGs at whole-sheet display scale. It is not a final high-magnification proofread. The four PNGs and consolidated `Counters.pdf` remain authoritative. Do not use this document as implementation-ready game data until the open checks are completed and the user approves the transcription.
+
+
+## 7. Corrections from direct image reinspection (8 December 2026)
+
+The four PNGs were reopened at full display resolution. This confirmed three errors in the initial pass:
+- Government Front: the A–D Coy counters in the second red block show **red hand symbols**, not red highlighted number squares. Their printed values are **2-7-5**.
+- Government Front: both Ind Coy counters show a **red flag/cross symbol** and the printed value **2-8-4**; this is not a red highlighted “2” followed by 8-4.
+- Rebel Front: there are **15 Wounded 0** markers visible (three rows of five), not 10.
+- Rebel Reverse: there are **15 No Rally / +2 Escape / +1 Court-Martial** markers visible (three groups/rows of five), not 10.
+
+These are direct visual corrections, not interpretations of what the symbols do. The earlier entries above have been amended accordingly. Further close inspection is still needed for all small text and coloured reverse-side codes.
