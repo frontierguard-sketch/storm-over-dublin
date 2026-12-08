@@ -38,7 +38,7 @@ export const MAP_AREAS = [
   { id: "31", name: null, source: null },
   { id: "32", name: null, source: null },
   { id: "33", name: "Richmond Barracks", source: "Rulebook §12.2.10" },
-  { id: "34", name: "Richmond Barracks", source: "Rulebook §12.3.5" note: "Name also appears at Area 33 in the Proclamation scenario setup (Rulebook §12.2.10); retained as a scenario-specific source reference, not silently reconciled.", },
+  { id: "34", name: "Richmond Barracks", source: "Rulebook §12.3.5", note: "Name also appears at Area 33 in the Proclamation scenario setup (Rulebook §12.2.10); retained as a scenario-specific source reference, not silently reconciled.", },
   { id: "35", name: "Royal Hospital", source: "Rulebook §12.3.6" },
   { id: "36", name: "Guinness Brewery", source: "Rulebook §12.3.6" },
   { id: "37", name: "Mendicity Institute", source: "Rulebook §12.3.6" },
