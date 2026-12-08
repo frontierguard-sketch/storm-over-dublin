@@ -4,7 +4,7 @@ The project source bundle supplied for *Storm Over Dublin* contains. The four co
 
 | Source file | Format | Status |
 |---|---|---|
-| SOD 3.2 Rulebook.pdf | PDF, 10 pages | Identified; full transcription/verification pending |
+| SOD 3.2 Rulebook.pdf | PDF, 10 pages | Core rule extraction recorded; user-supplied transcription of 3.0–3.2.2 (printed p. 2) added to `docs/rules-transcription.md`; visual comparison of that passage and full diplomatic transcription still pending |
 | SOD 3.2 Playbook.pdf | PDF, 20 pages | Identified; historical/background only — excluded from rules transcription |
 | SOD 3.2 Player Aid Card.pdf | PDF, 2 pages | User-supplied text transcription recorded in `docs/player-aid-transcription.md`; visual verification pending |
 | SOD 3.2 Counters Government Front.pdf / PNG | PDF/PNG, 1 page | PNG visually inspected; first-pass transcription in `docs/counter-transcription.md`; close verification pending |
