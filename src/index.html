@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17221e">
+  <title>Storm Over Dublin — Prototype</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><p class="eyebrow">DIGITAL PLAYTEST BUILD · 0.1</p><h1>Storm Over Dublin</h1><p class="subtitle">The Proclamation of the Republic · 1916</p></div>
+    <div class="turn-panel" aria-live="polite"><span>TURN</span><strong id="turn-value">2</strong><span>IMPULSE</span><strong id="impulse-value">0</strong><span id="weather-value" class="weather">FAIR</span></div>
+  </header>
+  <main>
+    <section class="toolbar" aria-label="Game controls">
+      <button id="prev-turn" class="secondary">− Turn</button><button id="next-turn">+ Turn</button>
+      <label>Impulse <select id="impulse-select"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      <label>Weather <select id="weather-select"><option>Fair</option><option>Rain</option></select></label>
+      <span class="status" id="save-status">Prototype state · local session only</span>
+    </section>
+    <div class="workspace">
+      <section class="map-panel">
+        <div class="panel-heading"><div><p class="eyebrow">GAME MAP</p><h2>Dublin</h2></div><span class="tag">Original map</span></div>
+        <div class="map-frame"><img src="../Original_Documents/SOD_3.2_Map_hi.jpg" alt="Storm Over Dublin game map" onerror="this.hidden=true;document.getElementById('map-fallback').hidden=false"><div id="map-fallback" hidden>Map image not found. Check the original document filename and path.</div></div>
+        <p class="hint">Map display only in this build. Area coordinates and ordinary land adjacency have not yet been digitised, so no movement paths are inferred.</p>
+      </section>
+      <aside class="side-panel">
+        <section class="card">
+          <p class="eyebrow">AREA INSPECTOR</p><h2>Selected area</h2>
+          <label for="area-select">Area / entry point</label><select id="area-select"></select>
+          <div class="area-summary"><strong id="area-name">01-1</strong><span id="area-kind">Map area</span></div>
+          <h3>Recorded bridge connections</h3><ul id="bridge-list" class="bridge-list"><li>Select an area to inspect its bridges.</li></ul>
+        </section>
+        <section class="card">
+          <p class="eyebrow">SCENARIO STATUS</p><h2>Starting position</h2>
+          <dl class="facts"><div><dt>Victory points</dt><dd>−31</dd></div><div><dt>Initiative</dt><dd>Rebel</dd></div><div><dt>Scenario</dt><dd>1916</dd></div></dl>
+          <p class="hint">Values from Rulebook §12.2.1. Unit placement and full turn resolution are not implemented yet.</p>
+        </section>
+        <section class="card">
+          <p class="eyebrow">BUILD NOTES</p><h2>Known limits</h2>
+          <ul class="limits"><li>Bridge links are loaded from the supplied CSV.</li><li>Bridge links are treated as bidirectional.</li><li>Ordinary adjacency is deliberately not guessed.</li><li>No combat, rally, fire or victory calculations yet.</li></ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <footer>Storm Over Dublin · Prototype 0.1 · Rules and data remain traceable to the source documents.</footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
