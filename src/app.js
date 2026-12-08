@@ -1,41 +1,103 @@
 import { BRIDGES } from "../data/bridges.js";
+import { UNITS } from "../data/units.js";
 
 const $ = (id) => document.getElementById(id);
-const areas = Array.from({length:58}, (_,i) => String(i+1).padStart(2,"0"));
-const entryPoints = ["Athlone Entry Area","Belfast Entry Point","Curragh Entry Area","Docks Entry Area","Kingstown Entry Area","RAF Baldonnel Box"];
-const select = $("area-select");
-const nodes = [...areas, ...entryPoints];
-for (const value of nodes) {
+
+// Bridge endpoints are zone identifiers (e.g. 10-2), not whole-area numbers.
+const zones = [...new Set(BRIDGES.flatMap(([a,b]) => [a,b]))]
+  .sort((a,b) => a.localeCompare(b, undefined, { numeric: true }));
+const areaSelect = $("area-select");
+for (const zone of zones) {
   const option = document.createElement("option");
-  option.value = value;
-  option.textContent = value;
-  select.append(option);
+  option.value = zone;
+  option.textContent = zone;
+  areaSelect.append(option);
 }
-const normalize = (value) => value.replace(/\\s+Entry Area$/," Entry Area");
-const bridgesFor = (area) => BRIDGES.filter(([a,b]) => a.startsWith(area) || b.startsWith(area) || a===area || b===area);
 function renderArea() {
-  const area = select.value;
-  $("area-name").textContent = area;
-  $("area-kind").textContent = area.includes("Entry") || area.includes("Box") || area.includes("Point") ? "Entry area / box" : "Map area";
-  const matches = bridgesFor(area);
+  const zone = areaSelect.value;
+  $("area-name").textContent = zone;
+  $("area-kind").textContent = zone.includes("Entry") || zone.includes("Box") ? "Entry point / box" : "Map zone";
+  const matches = BRIDGES.filter(([a,b]) => a === zone || b === zone);
   const list = $("bridge-list");
   list.replaceChildren();
   if (!matches.length) {
-    const li=document.createElement("li"); li.textContent="No recorded bridge connection for this selection."; list.append(li); return;
+    const li = document.createElement("li");
+    li.textContent = "No recorded bridge connection for this zone.";
+    list.append(li);
+    return;
   }
   for (const [a,b,note] of matches) {
-    const li=document.createElement("li");
-    const other = a===area ? b : b===area ? a : a.startsWith(area) ? b : a;
-    const strong=document.createElement("strong"); strong.textContent=other;
-    const small=document.createElement("small"); small.textContent=note || "Recorded bridge";
-    li.append(strong,small); list.append(li);
+    const li = document.createElement("li");
+    const strong = document.createElement("strong");
+    strong.textContent = a === zone ? b : a;
+    const small = document.createElement("small");
+    small.textContent = note || "Recorded bridge";
+    li.append(strong, small);
+    list.append(li);
   }
 }
-select.addEventListener("change",renderArea);
-select.value="10"; renderArea();
+areaSelect.addEventListener("change", renderArea);
+areaSelect.value = zones.includes("10-2") ? "10-2" : zones[0];
+renderArea();
 
-let turn=2;
-$("prev-turn").addEventListener("click",()=>{turn=Math.max(1,turn-1);$("turn-value").textContent=turn;});
-$("next-turn").addEventListener("click",()=>{turn=Math.min(21,turn+1);$("turn-value").textContent=turn;});
-$("impulse-select").addEventListener("change",e=>$("impulse-value").textContent=e.target.value);
-$("weather-select").addEventListener("change",e=>$("weather-value").textContent=e.target.value.toUpperCase());
+let turn = 2;
+$("prev-turn").addEventListener("click", () => {
+  turn = Math.max(1, turn - 1);
+  $("turn-value").textContent = turn;
+});
+$("next-turn").addEventListener("click", () => {
+  turn = Math.min(21, turn + 1);
+  $("turn-value").textContent = turn;
+});
+$("impulse-select").addEventListener("change", e => $("impulse-value").textContent = e.target.value);
+$("weather-select").addEventListener("change", e => $("weather-value").textContent = e.target.value.toUpperCase());
+
+// Counter detail is deliberately data-driven; no unverified sheet pairing is assumed.
+const unitSelect = $("unit-select");
+for (const unit of UNITS) {
+  const option = document.createElement("option");
+  option.value = unit.id;
+  option.textContent = unit.name;
+  unitSelect.append(option);
+}
+let fatigued = false;
+function renderUnit() {
+  const unit = UNITS.find(item => item.id === unitSelect.value);
+  const detail = $("unit-detail");
+  detail.replaceChildren();
+  if (!unit) return;
+  const stats = fatigued ? unit.fatigued : unit.fresh;
+  const heading = document.createElement("div");
+  heading.className = "unit-face";
+  heading.innerHTML = "";
+  const name = document.createElement("strong");
+  name.textContent = unit.name;
+  const side = document.createElement("span");
+  side.className = "face-tag";
+  side.textContent = fatigued ? "FATIGUED" : "FRESH";
+  heading.append(name, side);
+  const facts = document.createElement("dl");
+  facts.className = "unit-facts";
+  const rows = [
+    ["Side", unit.side], ["Formation", unit.formation], ["Type", unit.size],
+    ...(stats.attack !== undefined ? [["Attack Factor", stats.attack]] : []),
+    ["Defence Factor", stats.defence],
+    ...(stats.movement !== undefined ? [["Movement Factor", stats.movement]] : []),
+    ["Arrival", unit.arrival], ["Source", unit.source]
+  ];
+  for (const [label,value] of rows) {
+    const wrap = document.createElement("div");
+    const dt = document.createElement("dt");
+    const dd = document.createElement("dd");
+    dt.textContent = label;
+    dd.textContent = value;
+    wrap.append(dt,dd);
+    facts.append(wrap);
+  }
+  detail.append(heading,facts);
+  $("flip-unit").textContent = fatigued ? "Flip to fresh side" : "Flip to fatigued side";
+}
+unitSelect.addEventListener("change", () => { fatigued = false; renderUnit(); });
+$("flip-unit").addEventListener("click", () => { fatigued = !fatigued; renderUnit(); });
+unitSelect.value = UNITS[0]?.id ?? "";
+renderUnit();
