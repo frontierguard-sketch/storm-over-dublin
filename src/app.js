@@ -53,7 +53,7 @@ const namedAreaDetail = $("named-area-detail");
 for (const area of MAP_AREAS) {
   const option = document.createElement("option");
   option.value = area.id;
-  option.textContent = `${area.id} · ${area.name}`;
+  option.textContent = `${area.id} · ${area.name ?? "Name pending"}`;
   namedAreaSelect.append(option);
 }
 function renderNamedArea() {
@@ -61,17 +61,18 @@ function renderNamedArea() {
   namedAreaDetail.replaceChildren();
   if (!area) return;
   const title = document.createElement("strong");
-  title.textContent = `${area.id} · ${area.name}`;
-  const sides = document.createElement("span");
-  sides.className = "face-tag";
-  sides.textContent = area.sides.join(" / ");
+  title.textContent = `${area.id} · ${area.name ?? "Name not yet transcribed"}`;
+  const source = document.createElement("span");
+  source.className = "face-tag";
+  source.textContent = area.source ? area.source : "Map label pending";
   const endpoints = zones.filter(zone => zone.split("-")[0].replace(/^0+/, "") === area.id.replace(/^0+/, ""));
   const note = document.createElement("p");
   note.className = "hint";
-  note.textContent = endpoints.length
+  const bridgeText = endpoints.length
     ? `Recorded bridge endpoint${endpoints.length > 1 ? "s" : ""}: ${endpoints.join(", ")}. Select one to inspect its bridge links.`
     : "No bridge endpoint for this area appears in the current bridge register.";
-  namedAreaDetail.append(title, sides, note);
+  note.textContent = [area.note, bridgeText].filter(Boolean).join(" ");
+  namedAreaDetail.append(title, source, note);
   if (endpoints.length) {
     const links = document.createElement("div");
     links.className = "area-endpoints";
