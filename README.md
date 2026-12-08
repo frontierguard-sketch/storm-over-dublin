@@ -4,9 +4,9 @@ A digital implementation and rules reference for the *Storm Over Dublin* board g
 
 ## Project status
 
-**Current stage:** Early implementation — Prototype 0.3. Source transcription and verification continue alongside development.
+**Current stage:** Early implementation — Prototype 0.4. Source transcription and verification continue alongside development.
 
-The first scenario is **The Proclamation of the Republic (1916)**. The browser prototype includes the original map, turn/impulse/weather controls, map zoom and pan, bridge-zone inspection, one source-verified unit face flip, and a formation-level scenario setup reference. Unverified mechanics remain explicitly unimplemented; this is not yet a complete playable rules engine.
+The first scenario is **The Proclamation of the Republic (1916)**. The browser prototype includes the original map, turn/impulse/weather controls, map zoom and pan, a 58-area numbered index with rulebook-cited names, bridge-zone inspection, one source-verified unit face flip, and a formation-level scenario setup reference. Unverified mechanics remain explicitly unimplemented; this is not yet a complete playable rules engine.
 
 ### Map controls
 
