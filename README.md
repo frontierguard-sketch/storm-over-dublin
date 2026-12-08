@@ -46,3 +46,13 @@ Original game materials and artwork should remain in this private repository unl
 ## Contributions and changes
 
 Changes to rules data should be traceable to a source page, chart, map feature or explicit user ruling. Keep source-derived facts distinct from assumptions and implementation choices.
+
+## Run the prototype locally
+
+The prototype is a browser app using JavaScript modules. From the repository root, run:
+
+```bash
+python -m http.server 8000
+```
+
+Then open [http://localhost:8000/src/](http://localhost:8000/src/) in your browser. Keep the `Original_Documents/` folder in place so the map image can load.
