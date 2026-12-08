@@ -49,6 +49,7 @@ function renderArea() {
 }
 // Named area index: only places explicitly named in the 1916 set-up are included.
 const namedAreaSelect = $("named-area-select");
+const mapMarkSelect = $("map-mark-select");
 const namedAreaDetail = $("named-area-detail");
 const areaGrid = $("area-grid");
 for (const area of MAP_AREAS) {
@@ -211,7 +212,6 @@ unitSelect.value = UNITS[0]?.id ?? "";
 renderUnit();
 
 // Map calibration: approximate area centre-points, not inferred boundaries.
-const mapMarkSelect = $("map-mark-select");
 const mapMarkToggle = $("map-mark-toggle");
 const mapMarkStatus = $("map-mark-status");
 const mapMarkers = $("map-markers");
