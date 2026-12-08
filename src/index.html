@@ -22,7 +22,14 @@
     <div class="workspace">
       <section class="map-panel">
         <div class="panel-heading"><div><p class="eyebrow">GAME MAP</p><h2>Dublin</h2></div><span class="tag">Original map</span></div>
-        <div class="map-frame"><img src="../Original_Documents/SOD_3.2_Map_hi.jpg" alt="Storm Over Dublin game map" onerror="this.hidden=true;document.getElementById('map-fallback').hidden=false"><div id="map-fallback" hidden>Map image not found. Check the original document filename and path.</div></div>
+        <div class="map-zoom" role="group" aria-label="Map zoom controls">
+          <button id="zoom-out" class="secondary" type="button" aria-label="Zoom out">−</button>
+          <input id="map-zoom-range" type="range" min="50" max="300" step="10" value="100" aria-label="Map zoom level">
+          <button id="zoom-in" class="secondary" type="button" aria-label="Zoom in">+</button>
+          <button id="zoom-reset" class="secondary" type="button">Reset</button>
+          <output id="zoom-value" for="map-zoom-range">100%</output>
+        </div>
+        <div class="map-frame"><div id="map-stage" class="map-stage"><img src="../Original_Documents/SOD_3.2_Map_hi.jpg" alt="Storm Over Dublin game map" onerror="this.hidden=true;document.getElementById('map-fallback').hidden=false"><div id="map-fallback" hidden>Map image not found. Check the original document filename and path.</div></div></div>
         <p class="hint">Map shown at original scale. Unit placement and movement overlays are the next stage; this build does not invent area coordinates or land adjacency.</p>
       </section>
       <aside class="side-panel">
