@@ -289,3 +289,51 @@ The Rulebook repeatedly delegates exact values and procedures to the Player Aid 
 - Victory Point Chart, including the variable VP entries discussed in Section 5 (11.2.1).
 
 The Rulebook's core prose rules and the Proclamation scenario's principal instructions have been transcribed in structured, source-cited form. This is not yet a diplomatic word-for-word reproduction of every historical note, example, and scenario set-up list. Those details still need a final pass, alongside the Player Aid Card, map and counter sheets. The project remains **not approved for implementation** until those remaining sources and visual checks are complete.
+
+
+### 8.13 The Proclamation of the Republic — set-up transcription
+
+**Source:** Rulebook 12.2.8–12.2.11, printed pp. 6–7. The following preserves the Rulebook's formation/unit labels and area assignments. It transcribes the scenario set-up instructions; it does not replace the separate counter-sheet audit of each counter's printed front and reverse values.
+
+**12.2.8 Optional British Set Up**
+
+Government Player may set up the 3rd Irish, 3rd RIRif, 6th RCR, and/or 10th RDFus as Large Units as specified in the Government Set Up (12.2.10). The Units not chosen are placed in the Removed Box.
+
+**12.2.9 Optional Rebel Set Up**
+
+Rebel Player places all Rebel Units in the Rebel Cup and draws 45 Units and place them as follows;
+
+| Area | Set-up |
+|---|---|
+| 02 (Liberty Hall) | HQ, ICA, and 5th Dublin Units. |
+| 05 (Four Courts) | 1st Dublin Units. |
+| 18 (Rotunda) | Hibernian Units. |
+| 44 (Boland’s Bakery) | 3rd Dublin Units. |
+| 51 | 4th Dublin Units. |
+| 57 (St Stephens Green) | 2nd Dublin Units. |
+
+**12.2.10 Government Set Up**
+
+| Area | Set-up |
+|---|---|
+| 06 (Royal Barracks) | Either Dublin (10th RDFus) and 10th RDFus (D Coy) or 10th RDFus (A Coy, B Coy, C Coy, and D Coy). |
+| 07 (Parkgate) | Ireland (Cowan). |
+| 10 (Viceregal Lodge) | Ireland (Wimborne). |
+| 11 (Marlborough Barracks) | Either Dublin (6th RCR) and 6th RCR (12th PWRL); or 6th RCR (3/1st City, 3/1st CLY, 3/1st WHY, 5th RIL, and 12th PWRL). |
+| 12 (Constabulary Barracks) | Dublin (RIC Cadets). |
+| 24 (North Wall Station) | 6th RCR (Convoy). |
+| 30 (Portobello Barracks) | Either Dublin (Kennard and 3rd RIRif) and 3rd RIRif (Colthurst and D Coy); or Dublin (Kennard) and 3rd RIRif (Colthurst, A Coy, B Coy, C Coy, and D Coy). |
+| 33 (Richmond Barracks) | Either Dublin (3rd Irish); or 3rd Irish (A Coy, B Coy, C Coy, and D Coy). |
+| 39 (Dublin Castle) | Ireland (Price). |
+
+**12.2.11 Rebel Set Up**
+
+| Area | Set-up |
+|---|---|
+| 02 (Liberty Hall) | HQ (Clarke, J Connolly, MacDermott, P Pearse, G Plunkett, J Plunkett, A Coy, and Cumann), ICA (S Connolly, Mallin, Markievicz, A Coy, B Coy, C Coy, D Coy, and E Coy), 1st Dublin (Heuston and D Coy), and 4th Dublin (E Coy). |
+| 05 (Four Courts) | 1st Dublin (Béaslai, E Daly, Holohan, A Coy, B Coy, C Coy, F Coy, G Coy, and Fianna). |
+| 44 (Boland’s Bakery) | 3rd Dublin (de Valera, and A Coy, C Coy, and D Coy). |
+| 51 | 4th Dublin (Brugha, Céannt, and A Coy, D Coy, and F Coy). |
+| 57 (St Stephens Green) | 2nd Dublin (MacBride, MacDonagh, O’Hanrahan, A Coy, B Coy, C Coy, D Coy, and Fianna). |
+
+**Cross-checks still required:** compare the above formation labels, named Leaders, Companies, and optional Large Unit groupings with the Government and Rebel counter-sheet fronts and reverses. Do not infer counter strengths, Ability, Rank, MF, Fatigued DF, or reverse-side Formation labels from this set-up list. The original Rulebook typography (including spellings such as “St Stephens Green”, “Béaslai”, and “Céannt”) is retained as printed in the extracted source.
