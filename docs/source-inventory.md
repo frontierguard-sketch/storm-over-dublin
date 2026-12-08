@@ -6,7 +6,7 @@ The project source bundle supplied for *Storm Over Dublin* contains:
 |---|---|---|
 | SOD 3.2 Rulebook.pdf | PDF, 10 pages | Identified; full transcription/verification pending |
 | SOD 3.2 Playbook.pdf | PDF, 20 pages | Identified; historical/background only — excluded from rules transcription |
-| SOD 3.2 Player Aid Card.pdf | PDF, 2 pages | Identified; full transcription/verification pending |
+| SOD 3.2 Player Aid Card.pdf | PDF, 2 pages | User-supplied text transcription recorded in `docs/player-aid-transcription.md`; visual verification pending |
 | SOD 3.2 Counters Government Front.pdf | PDF, 1 page | Identified; counter transcription pending |
 | SOD 3.2 Counters Government Reverse.pdf | PDF, 1 page | Identified; counter transcription pending |
 | SOD 3.2 Counters Rebel Front.pdf | PDF, 1 page | Identified; counter transcription pending |
